@@ -1,0 +1,1001 @@
+Order ID,Order Date,Ship Date,Ship Mode,Segment,Region,Category,Sub-Category,Quantity,Discount,Sales,Profit
+CA-2017-000000,01/01/2014,05/01/2014,Standard Class,Corporate,Central,Technology,Machines,10,0.5,1218.2,-96.43
+CA-2017-000001,01/01/2014,05/01/2014,Same Day,Corporate,South,Furniture,Bookcases,13,0.5,783.57,489.26
+CA-2017-000002,01/01/2014,05/01/2014,First Class,Corporate,Central,Technology,Machines,4,0.1,488.2,-53.63
+CA-2017-000003,02/01/2014,06/01/2014,Second Class,Home Office,South,Technology,Machines,4,0.3,198.98,-108.75
+CA-2017-000004,02/01/2014,06/01/2014,Same Day,Home Office,West,Furniture,Furnishings,7,0.1,636.69,-57.53
+CA-2017-000005,02/01/2014,06/01/2014,Same Day,Corporate,Central,Furniture,Chairs,10,0.0,202.32,338.34
+CA-2017-000006,03/01/2014,07/01/2014,Same Day,Consumer,East,Technology,Copiers,11,0.2,362.02,97.85
+CA-2017-000007,03/01/2014,07/01/2014,Standard Class,Home Office,West,Office Supplies,Envelopes,11,0.2,1974.8,195.79
+CA-2017-000008,03/01/2014,07/01/2014,First Class,Consumer,East,Technology,Machines,9,0.3,893.77,-185.29
+CA-2017-000009,04/01/2014,08/01/2014,Same Day,Home Office,West,Technology,Accessories,9,0.5,1068.42,-175.9
+CA-2017-000010,04/01/2014,08/01/2014,Second Class,Corporate,Central,Technology,Accessories,5,0.3,1748.5,112.08
+CA-2017-000011,04/01/2014,08/01/2014,First Class,Home Office,South,Technology,Copiers,10,0.5,1991.18,371.66
+CA-2017-000012,05/01/2014,09/01/2014,Second Class,Corporate,West,Furniture,Furnishings,1,0.5,1169.6,419.67
+CA-2017-000013,05/01/2014,09/01/2014,First Class,Home Office,South,Technology,Machines,1,0.2,1626.82,-139.31
+CA-2017-000014,05/01/2014,09/01/2014,Second Class,Corporate,West,Office Supplies,Envelopes,6,0.3,660.61,176.85
+CA-2017-000015,06/01/2014,10/01/2014,Standard Class,Corporate,East,Furniture,Bookcases,2,0.1,618.43,439.26
+CA-2017-000016,06/01/2014,10/01/2014,Same Day,Corporate,East,Office Supplies,Paper,8,0.5,811.38,71.58
+CA-2017-000017,06/01/2014,10/01/2014,Second Class,Corporate,West,Office Supplies,Paper,13,0.4,1348.29,380.7
+CA-2017-000018,07/01/2014,11/01/2014,First Class,Consumer,South,Office Supplies,Binders,9,0.4,1367.56,-106.41
+CA-2017-000019,07/01/2014,11/01/2014,Same Day,Corporate,Central,Office Supplies,Paper,13,0.1,637.33,454.78
+CA-2017-000020,07/01/2014,11/01/2014,Same Day,Consumer,Central,Furniture,Furnishings,4,0.4,275.09,326.0
+CA-2017-000021,08/01/2014,12/01/2014,First Class,Consumer,East,Furniture,Tables,5,0.0,1268.47,458.93
+CA-2017-000022,08/01/2014,12/01/2014,Second Class,Corporate,Central,Office Supplies,Storage,11,0.5,265.37,273.63
+CA-2017-000023,08/01/2014,12/01/2014,Standard Class,Consumer,East,Office Supplies,Paper,8,0.1,1161.2,54.38
+CA-2017-000024,09/01/2014,13/01/2014,Standard Class,Home Office,Central,Furniture,Chairs,3,0.3,1389.91,456.73
+CA-2017-000025,09/01/2014,13/01/2014,Second Class,Corporate,West,Furniture,Tables,5,0.5,1404.22,-7.1
+CA-2017-000026,09/01/2014,13/01/2014,Same Day,Consumer,East,Furniture,Bookcases,3,0.1,1509.41,32.52
+CA-2017-000027,10/01/2014,14/01/2014,Same Day,Corporate,East,Technology,Machines,12,0.2,1746.99,290.57
+CA-2017-000028,10/01/2014,14/01/2014,Same Day,Corporate,West,Technology,Copiers,10,0.3,1004.92,335.72
+CA-2017-000029,10/01/2014,14/01/2014,Same Day,Corporate,East,Technology,Accessories,3,0.2,1463.2,450.58
+CA-2017-000030,11/01/2014,15/01/2014,Second Class,Consumer,Central,Office Supplies,Storage,3,0.5,1242.15,-56.64
+CA-2017-000031,11/01/2014,15/01/2014,Same Day,Home Office,Central,Technology,Phones,13,0.3,381.41,358.6
+CA-2017-000032,11/01/2014,15/01/2014,First Class,Home Office,East,Office Supplies,Envelopes,12,0.4,61.12,316.98
+CA-2017-000033,12/01/2014,16/01/2014,Same Day,Consumer,Central,Office Supplies,Binders,7,0.1,576.24,-155.34
+CA-2017-000034,12/01/2014,16/01/2014,Standard Class,Corporate,South,Technology,Accessories,7,0.5,891.64,71.06
+CA-2017-000035,12/01/2014,16/01/2014,Same Day,Consumer,East,Office Supplies,Paper,7,0.0,1238.04,-2.06
+CA-2017-000036,13/01/2014,17/01/2014,Second Class,Consumer,West,Technology,Accessories,10,0.3,1701.42,13.14
+CA-2017-000037,13/01/2014,17/01/2014,Standard Class,Consumer,South,Technology,Copiers,8,0.3,400.53,488.06
+CA-2017-000038,13/01/2014,17/01/2014,Second Class,Corporate,East,Furniture,Bookcases,5,0.5,259.84,249.94
+CA-2017-000039,14/01/2014,18/01/2014,Second Class,Consumer,West,Technology,Copiers,5,0.5,1927.33,302.37
+CA-2017-000040,14/01/2014,18/01/2014,Standard Class,Corporate,Central,Furniture,Chairs,4,0.2,225.01,483.63
+CA-2017-000041,14/01/2014,18/01/2014,Second Class,Consumer,West,Technology,Copiers,7,0.4,962.2,64.04
+CA-2017-000042,15/01/2014,19/01/2014,Second Class,Home Office,South,Technology,Phones,10,0.2,1175.27,361.29
+CA-2017-000043,15/01/2014,19/01/2014,Same Day,Consumer,Central,Furniture,Furnishings,4,0.2,1087.34,104.17
+CA-2017-000044,15/01/2014,19/01/2014,First Class,Consumer,East,Furniture,Bookcases,2,0.4,181.2,408.67
+CA-2017-000045,16/01/2014,20/01/2014,Second Class,Home Office,Central,Technology,Phones,4,0.0,123.48,-73.54
+CA-2017-000046,16/01/2014,20/01/2014,Second Class,Corporate,East,Office Supplies,Paper,13,0.2,219.91,463.38
+CA-2017-000047,16/01/2014,20/01/2014,Second Class,Corporate,East,Furniture,Tables,13,0.2,1175.32,-46.86
+CA-2017-000048,17/01/2014,21/01/2014,Same Day,Consumer,West,Office Supplies,Envelopes,8,0.3,1093.25,28.35
+CA-2017-000049,17/01/2014,21/01/2014,First Class,Home Office,West,Office Supplies,Paper,9,0.4,475.14,329.33
+CA-2017-000050,17/01/2014,21/01/2014,Standard Class,Corporate,West,Office Supplies,Binders,3,0.1,1279.17,75.63
+CA-2017-000051,18/01/2014,22/01/2014,Same Day,Consumer,South,Furniture,Tables,7,0.0,1641.93,225.75
+CA-2017-000052,18/01/2014,22/01/2014,Same Day,Home Office,South,Office Supplies,Storage,12,0.0,92.74,111.2
+CA-2017-000053,18/01/2014,22/01/2014,First Class,Corporate,West,Furniture,Bookcases,9,0.4,1001.28,319.66
+CA-2017-000054,19/01/2014,23/01/2014,First Class,Corporate,South,Office Supplies,Envelopes,11,0.5,1381.73,-40.17
+CA-2017-000055,19/01/2014,23/01/2014,Same Day,Home Office,Central,Technology,Phones,4,0.5,512.1,-159.08
+CA-2017-000056,19/01/2014,23/01/2014,Standard Class,Home Office,Central,Technology,Machines,10,0.3,622.46,9.95
+CA-2017-000057,20/01/2014,24/01/2014,Same Day,Home Office,South,Furniture,Bookcases,3,0.3,1231.14,132.02
+CA-2017-000058,20/01/2014,24/01/2014,First Class,Home Office,South,Technology,Phones,5,0.4,1796.89,-82.39
+CA-2017-000059,20/01/2014,24/01/2014,Standard Class,Consumer,Central,Technology,Accessories,1,0.3,1621.75,48.36
+CA-2017-000060,21/01/2014,25/01/2014,First Class,Home Office,East,Office Supplies,Paper,3,0.0,1170.43,79.99
+CA-2017-000061,21/01/2014,25/01/2014,Standard Class,Corporate,Central,Furniture,Furnishings,8,0.0,1463.14,-159.83
+CA-2017-000062,21/01/2014,25/01/2014,Second Class,Corporate,Central,Office Supplies,Paper,11,0.1,736.0,208.32
+CA-2017-000063,22/01/2014,26/01/2014,First Class,Consumer,South,Office Supplies,Binders,8,0.5,1285.52,419.04
+CA-2017-000064,22/01/2014,26/01/2014,First Class,Corporate,Central,Office Supplies,Storage,13,0.4,937.7,-93.78
+CA-2017-000065,22/01/2014,26/01/2014,Same Day,Corporate,South,Office Supplies,Paper,4,0.2,387.97,218.47
+CA-2017-000066,23/01/2014,27/01/2014,First Class,Home Office,South,Office Supplies,Envelopes,2,0.5,1406.46,265.32
+CA-2017-000067,23/01/2014,27/01/2014,First Class,Corporate,West,Office Supplies,Paper,13,0.2,1117.36,93.53
+CA-2017-000068,23/01/2014,27/01/2014,Second Class,Consumer,Central,Office Supplies,Binders,8,0.1,723.66,290.77
+CA-2017-000069,24/01/2014,28/01/2014,First Class,Home Office,East,Furniture,Furnishings,8,0.1,1823.56,87.51
+CA-2017-000070,24/01/2014,28/01/2014,Second Class,Home Office,West,Technology,Accessories,10,0.3,51.66,153.25
+CA-2017-000071,24/01/2014,28/01/2014,Second Class,Consumer,South,Office Supplies,Envelopes,4,0.1,638.39,-194.85
+CA-2017-000072,25/01/2014,29/01/2014,Second Class,Home Office,South,Office Supplies,Binders,3,0.1,123.19,284.2
+CA-2017-000073,25/01/2014,29/01/2014,Second Class,Home Office,East,Office Supplies,Storage,2,0.2,1535.39,262.94
+CA-2017-000074,25/01/2014,29/01/2014,Standard Class,Consumer,South,Office Supplies,Binders,9,0.3,1407.19,-173.12
+CA-2017-000075,26/01/2014,30/01/2014,Same Day,Home Office,Central,Office Supplies,Binders,1,0.1,669.39,57.78
+CA-2017-000076,26/01/2014,30/01/2014,Standard Class,Consumer,West,Office Supplies,Binders,7,0.5,1354.57,485.32
+CA-2017-000077,26/01/2014,30/01/2014,First Class,Consumer,South,Technology,Phones,5,0.1,797.92,94.52
+CA-2017-000078,27/01/2014,31/01/2014,Standard Class,Corporate,South,Technology,Machines,8,0.3,1514.95,151.36
+CA-2017-000079,27/01/2014,31/01/2014,Standard Class,Corporate,East,Office Supplies,Storage,4,0.4,913.83,436.95
+CA-2017-000080,27/01/2014,31/01/2014,First Class,Home Office,Central,Technology,Copiers,7,0.3,830.44,302.08
+CA-2017-000081,28/01/2014,01/02/2014,First Class,Home Office,South,Furniture,Tables,13,0.2,1870.11,207.45
+CA-2017-000082,28/01/2014,01/02/2014,First Class,Consumer,East,Office Supplies,Storage,5,0.4,509.25,358.46
+CA-2017-000083,28/01/2014,01/02/2014,Standard Class,Home Office,South,Furniture,Bookcases,5,0.5,249.69,405.06
+CA-2017-000084,29/01/2014,02/02/2014,Standard Class,Consumer,East,Furniture,Tables,9,0.0,1173.24,119.82
+CA-2017-000085,29/01/2014,02/02/2014,First Class,Consumer,East,Office Supplies,Storage,9,0.3,1938.95,132.58
+CA-2017-000086,29/01/2014,02/02/2014,Same Day,Home Office,Central,Technology,Phones,13,0.2,761.9,70.24
+CA-2017-000087,30/01/2014,03/02/2014,Same Day,Consumer,South,Furniture,Chairs,9,0.5,133.45,476.69
+CA-2017-000088,30/01/2014,03/02/2014,Second Class,Corporate,Central,Office Supplies,Paper,12,0.4,685.22,288.02
+CA-2017-000089,30/01/2014,03/02/2014,First Class,Home Office,East,Furniture,Furnishings,6,0.5,1016.8,-141.74
+CA-2017-000090,31/01/2014,04/02/2014,Second Class,Corporate,West,Furniture,Furnishings,6,0.3,332.23,404.07
+CA-2017-000091,31/01/2014,04/02/2014,Same Day,Home Office,South,Furniture,Tables,5,0.1,1319.62,136.39
+CA-2017-000092,31/01/2014,04/02/2014,Second Class,Consumer,West,Furniture,Tables,9,0.3,1995.52,-151.87
+CA-2017-000093,01/02/2014,05/02/2014,First Class,Home Office,South,Technology,Phones,10,0.0,908.96,184.8
+CA-2017-000094,01/02/2014,05/02/2014,First Class,Corporate,Central,Furniture,Furnishings,8,0.3,715.91,92.01
+CA-2017-000095,01/02/2014,05/02/2014,First Class,Consumer,Central,Furniture,Bookcases,7,0.4,807.4,414.42
+CA-2017-000096,02/02/2014,06/02/2014,Standard Class,Home Office,Central,Furniture,Chairs,7,0.4,239.14,-57.2
+CA-2017-000097,02/02/2014,06/02/2014,Second Class,Home Office,Central,Technology,Accessories,6,0.3,1767.71,378.53
+CA-2017-000098,02/02/2014,06/02/2014,Same Day,Home Office,Central,Furniture,Furnishings,5,0.4,835.5,190.38
+CA-2017-000099,03/02/2014,07/02/2014,Same Day,Corporate,West,Furniture,Bookcases,13,0.1,780.68,-161.77
+CA-2017-000100,03/02/2014,07/02/2014,Same Day,Corporate,Central,Technology,Machines,4,0.5,1322.78,480.29
+CA-2017-000101,03/02/2014,07/02/2014,Standard Class,Home Office,East,Technology,Phones,3,0.3,889.65,158.83
+CA-2017-000102,04/02/2014,08/02/2014,Standard Class,Consumer,East,Technology,Copiers,3,0.1,1299.98,3.61
+CA-2017-000103,04/02/2014,08/02/2014,First Class,Consumer,West,Furniture,Furnishings,6,0.5,132.28,128.58
+CA-2017-000104,04/02/2014,08/02/2014,Same Day,Corporate,South,Technology,Accessories,4,0.5,1629.31,400.5
+CA-2017-000105,05/02/2014,09/02/2014,Standard Class,Consumer,East,Technology,Copiers,12,0.1,1881.6,13.43
+CA-2017-000106,05/02/2014,09/02/2014,First Class,Corporate,South,Furniture,Furnishings,12,0.2,1301.04,-65.13
+CA-2017-000107,05/02/2014,09/02/2014,Same Day,Home Office,West,Technology,Phones,6,0.3,1909.59,-109.65
+CA-2017-000108,06/02/2014,10/02/2014,Second Class,Corporate,South,Furniture,Furnishings,3,0.5,311.35,8.5
+CA-2017-000109,06/02/2014,10/02/2014,First Class,Corporate,South,Office Supplies,Storage,4,0.5,960.06,346.03
+CA-2017-000110,06/02/2014,10/02/2014,Standard Class,Home Office,South,Technology,Phones,9,0.4,1207.6,130.14
+CA-2017-000111,07/02/2014,11/02/2014,Standard Class,Consumer,South,Office Supplies,Binders,5,0.5,1167.66,-40.76
+CA-2017-000112,07/02/2014,11/02/2014,First Class,Corporate,West,Furniture,Tables,13,0.1,808.91,-83.67
+CA-2017-000113,07/02/2014,11/02/2014,First Class,Corporate,East,Technology,Copiers,7,0.5,682.79,32.91
+CA-2017-000114,08/02/2014,12/02/2014,Standard Class,Home Office,Central,Furniture,Tables,10,0.2,262.38,457.95
+CA-2017-000115,08/02/2014,12/02/2014,Second Class,Consumer,South,Office Supplies,Storage,2,0.3,789.57,40.12
+CA-2017-000116,08/02/2014,12/02/2014,Same Day,Corporate,East,Furniture,Chairs,5,0.3,333.7,491.69
+CA-2017-000117,09/02/2014,13/02/2014,Second Class,Home Office,East,Technology,Phones,9,0.5,1471.39,139.66
+CA-2017-000118,09/02/2014,13/02/2014,First Class,Corporate,West,Technology,Phones,11,0.0,425.57,-74.59
+CA-2017-000119,09/02/2014,13/02/2014,Second Class,Home Office,East,Office Supplies,Storage,3,0.0,126.54,423.8
+CA-2017-000120,10/02/2014,14/02/2014,Standard Class,Consumer,West,Furniture,Bookcases,9,0.1,1109.21,122.25
+CA-2017-000121,10/02/2014,14/02/2014,First Class,Consumer,South,Technology,Accessories,11,0.0,1194.51,296.77
+CA-2017-000122,10/02/2014,14/02/2014,Same Day,Consumer,South,Office Supplies,Paper,6,0.1,1745.11,488.6
+CA-2017-000123,11/02/2014,15/02/2014,Standard Class,Consumer,Central,Technology,Accessories,4,0.4,1158.19,-164.88
+CA-2017-000124,11/02/2014,15/02/2014,Standard Class,Corporate,Central,Technology,Copiers,7,0.1,697.51,-132.31
+CA-2017-000125,11/02/2014,15/02/2014,Same Day,Corporate,Central,Furniture,Chairs,8,0.0,1607.99,304.32
+CA-2017-000126,12/02/2014,16/02/2014,Same Day,Consumer,East,Technology,Phones,6,0.5,1085.15,-2.72
+CA-2017-000127,12/02/2014,16/02/2014,Second Class,Consumer,South,Furniture,Tables,5,0.4,167.77,-70.99
+CA-2017-000128,12/02/2014,16/02/2014,First Class,Consumer,West,Technology,Phones,6,0.0,1136.04,-172.45
+CA-2017-000129,13/02/2014,17/02/2014,Same Day,Corporate,Central,Office Supplies,Paper,5,0.1,1816.96,-184.71
+CA-2017-000130,13/02/2014,17/02/2014,Same Day,Consumer,West,Technology,Copiers,8,0.2,798.66,342.14
+CA-2017-000131,13/02/2014,17/02/2014,First Class,Consumer,West,Furniture,Furnishings,1,0.3,599.69,-105.9
+CA-2017-000132,14/02/2014,18/02/2014,Same Day,Consumer,Central,Furniture,Bookcases,11,0.0,295.5,127.4
+CA-2017-000133,14/02/2014,18/02/2014,Same Day,Home Office,South,Office Supplies,Envelopes,7,0.1,311.38,224.13
+CA-2017-000134,14/02/2014,18/02/2014,Second Class,Consumer,Central,Technology,Accessories,10,0.4,871.22,99.85
+CA-2017-000135,15/02/2014,19/02/2014,Standard Class,Home Office,West,Technology,Copiers,10,0.0,1195.4,-181.03
+CA-2017-000136,15/02/2014,19/02/2014,Standard Class,Home Office,Central,Office Supplies,Storage,11,0.0,170.42,348.45
+CA-2017-000137,15/02/2014,19/02/2014,Standard Class,Consumer,West,Technology,Phones,2,0.3,1879.74,-192.64
+CA-2017-000138,16/02/2014,20/02/2014,Standard Class,Home Office,West,Technology,Accessories,9,0.1,1512.72,333.32
+CA-2017-000139,16/02/2014,20/02/2014,Same Day,Consumer,Central,Furniture,Chairs,1,0.2,1177.38,425.31
+CA-2017-000140,16/02/2014,20/02/2014,First Class,Corporate,East,Technology,Machines,11,0.4,1658.59,102.99
+CA-2017-000141,17/02/2014,21/02/2014,First Class,Corporate,Central,Technology,Machines,10,0.1,169.57,174.88
+CA-2017-000142,17/02/2014,21/02/2014,Second Class,Corporate,East,Office Supplies,Storage,6,0.4,958.91,133.89
+CA-2017-000143,17/02/2014,21/02/2014,Second Class,Corporate,West,Office Supplies,Binders,9,0.0,1263.89,72.45
+CA-2017-000144,18/02/2014,22/02/2014,Same Day,Home Office,West,Furniture,Chairs,1,0.3,1659.02,421.2
+CA-2017-000145,18/02/2014,22/02/2014,First Class,Consumer,East,Technology,Phones,4,0.3,1569.1,425.75
+CA-2017-000146,18/02/2014,22/02/2014,First Class,Consumer,West,Technology,Phones,4,0.5,561.37,35.07
+CA-2017-000147,19/02/2014,23/02/2014,Standard Class,Consumer,East,Technology,Machines,9,0.2,1882.35,230.55
+CA-2017-000148,19/02/2014,23/02/2014,Same Day,Corporate,East,Furniture,Bookcases,11,0.3,257.45,448.84
+CA-2017-000149,19/02/2014,23/02/2014,Same Day,Corporate,West,Furniture,Tables,5,0.0,1751.52,473.44
+CA-2017-000150,20/02/2014,24/02/2014,Standard Class,Consumer,South,Office Supplies,Paper,5,0.2,1942.17,156.27
+CA-2017-000151,20/02/2014,24/02/2014,Same Day,Corporate,East,Furniture,Chairs,6,0.1,362.54,116.98
+CA-2017-000152,20/02/2014,24/02/2014,Same Day,Consumer,Central,Technology,Copiers,1,0.3,1446.91,-4.91
+CA-2017-000153,21/02/2014,25/02/2014,Second Class,Consumer,Central,Technology,Copiers,1,0.2,90.17,471.21
+CA-2017-000154,21/02/2014,25/02/2014,First Class,Consumer,West,Furniture,Bookcases,9,0.0,816.79,-100.03
+CA-2017-000155,21/02/2014,25/02/2014,Same Day,Consumer,South,Technology,Machines,3,0.5,1037.4,205.88
+CA-2017-000156,22/02/2014,26/02/2014,Second Class,Consumer,West,Technology,Machines,4,0.4,1165.48,-2.21
+CA-2017-000157,22/02/2014,26/02/2014,First Class,Consumer,South,Furniture,Tables,1,0.4,1872.52,-4.69
+CA-2017-000158,22/02/2014,26/02/2014,Standard Class,Consumer,East,Furniture,Tables,9,0.0,1347.78,83.48
+CA-2017-000159,23/02/2014,27/02/2014,Second Class,Corporate,East,Technology,Machines,8,0.0,967.74,499.16
+CA-2017-000160,23/02/2014,27/02/2014,Second Class,Consumer,East,Technology,Machines,2,0.4,1621.25,-161.52
+CA-2017-000161,23/02/2014,27/02/2014,First Class,Consumer,East,Technology,Machines,8,0.5,1901.56,204.98
+CA-2017-000162,24/02/2014,28/02/2014,Standard Class,Corporate,Central,Office Supplies,Envelopes,7,0.2,53.91,-142.2
+CA-2017-000163,24/02/2014,28/02/2014,Second Class,Corporate,Central,Office Supplies,Paper,11,0.4,1965.22,-91.84
+CA-2017-000164,24/02/2014,28/02/2014,Same Day,Corporate,West,Office Supplies,Envelopes,6,0.0,181.4,107.69
+CA-2017-000165,25/02/2014,01/03/2014,Same Day,Consumer,South,Furniture,Furnishings,1,0.3,1630.63,157.32
+CA-2017-000166,25/02/2014,01/03/2014,Same Day,Home Office,East,Office Supplies,Storage,7,0.1,567.87,-18.85
+CA-2017-000167,25/02/2014,01/03/2014,Standard Class,Home Office,East,Furniture,Bookcases,10,0.5,273.04,21.52
+CA-2017-000168,26/02/2014,02/03/2014,Second Class,Corporate,South,Furniture,Chairs,7,0.5,885.31,-139.12
+CA-2017-000169,26/02/2014,02/03/2014,Same Day,Home Office,South,Office Supplies,Binders,13,0.3,1291.47,12.25
+CA-2017-000170,26/02/2014,02/03/2014,Standard Class,Corporate,West,Office Supplies,Envelopes,9,0.3,768.09,476.59
+CA-2017-000171,27/02/2014,03/03/2014,Same Day,Consumer,South,Office Supplies,Paper,1,0.0,118.59,461.3
+CA-2017-000172,27/02/2014,03/03/2014,First Class,Home Office,East,Technology,Machines,2,0.4,1202.93,34.41
+CA-2017-000173,27/02/2014,03/03/2014,Second Class,Consumer,East,Office Supplies,Storage,11,0.2,1805.78,199.6
+CA-2017-000174,28/02/2014,04/03/2014,Second Class,Home Office,East,Technology,Copiers,9,0.5,772.6,436.72
+CA-2017-000175,28/02/2014,04/03/2014,Standard Class,Consumer,East,Furniture,Chairs,13,0.5,440.5,-195.67
+CA-2017-000176,28/02/2014,04/03/2014,Standard Class,Home Office,East,Technology,Accessories,9,0.3,890.73,367.48
+CA-2017-000177,01/03/2014,05/03/2014,Second Class,Consumer,West,Office Supplies,Binders,13,0.4,106.24,463.86
+CA-2017-000178,01/03/2014,05/03/2014,Same Day,Consumer,East,Furniture,Chairs,6,0.5,1642.77,-136.07
+CA-2017-000179,01/03/2014,05/03/2014,Same Day,Home Office,West,Furniture,Chairs,6,0.2,1654.42,-86.99
+CA-2017-000180,02/03/2014,06/03/2014,First Class,Consumer,East,Furniture,Chairs,4,0.3,1180.12,472.52
+CA-2017-000181,02/03/2014,06/03/2014,Same Day,Consumer,Central,Technology,Machines,4,0.2,712.67,176.28
+CA-2017-000182,02/03/2014,06/03/2014,Standard Class,Consumer,Central,Office Supplies,Storage,5,0.4,1601.57,-190.06
+CA-2017-000183,03/03/2014,07/03/2014,Standard Class,Home Office,Central,Furniture,Chairs,3,0.5,1113.83,-19.66
+CA-2017-000184,03/03/2014,07/03/2014,Same Day,Home Office,Central,Furniture,Tables,1,0.1,1653.61,114.96
+CA-2017-000185,03/03/2014,07/03/2014,Standard Class,Consumer,West,Furniture,Furnishings,1,0.5,1266.6,285.04
+CA-2017-000186,04/03/2014,08/03/2014,Second Class,Consumer,West,Technology,Accessories,12,0.4,1570.97,313.21
+CA-2017-000187,04/03/2014,08/03/2014,Second Class,Home Office,South,Technology,Accessories,13,0.5,1201.14,496.8
+CA-2017-000188,04/03/2014,08/03/2014,Same Day,Home Office,East,Office Supplies,Paper,7,0.5,834.14,1.26
+CA-2017-000189,05/03/2014,09/03/2014,Second Class,Consumer,Central,Technology,Phones,1,0.0,1916.31,176.75
+CA-2017-000190,05/03/2014,09/03/2014,Second Class,Consumer,West,Furniture,Bookcases,1,0.5,1086.82,173.33
+CA-2017-000191,05/03/2014,09/03/2014,First Class,Consumer,East,Office Supplies,Paper,3,0.5,1214.13,83.95
+CA-2017-000192,06/03/2014,10/03/2014,First Class,Corporate,East,Furniture,Chairs,10,0.2,448.77,-81.59
+CA-2017-000193,06/03/2014,10/03/2014,Second Class,Home Office,West,Furniture,Tables,4,0.1,1255.05,484.22
+CA-2017-000194,06/03/2014,10/03/2014,Same Day,Corporate,Central,Technology,Accessories,4,0.2,1147.5,397.32
+CA-2017-000195,07/03/2014,11/03/2014,First Class,Home Office,South,Office Supplies,Binders,2,0.2,377.83,148.83
+CA-2017-000196,07/03/2014,11/03/2014,Standard Class,Home Office,East,Technology,Machines,1,0.3,128.58,222.27
+CA-2017-000197,07/03/2014,11/03/2014,Standard Class,Home Office,South,Technology,Machines,3,0.0,1212.68,-40.92
+CA-2017-000198,08/03/2014,12/03/2014,Standard Class,Home Office,Central,Office Supplies,Envelopes,11,0.2,1529.75,180.65
+CA-2017-000199,08/03/2014,12/03/2014,Same Day,Home Office,Central,Furniture,Chairs,4,0.4,1051.57,286.48
+CA-2017-000200,08/03/2014,12/03/2014,Second Class,Home Office,South,Furniture,Furnishings,3,0.4,461.28,160.62
+CA-2017-000201,09/03/2014,13/03/2014,Standard Class,Home Office,Central,Office Supplies,Envelopes,8,0.5,1336.38,493.2
+CA-2017-000202,09/03/2014,13/03/2014,Same Day,Corporate,East,Furniture,Furnishings,10,0.3,169.41,227.94
+CA-2017-000203,09/03/2014,13/03/2014,First Class,Consumer,South,Office Supplies,Storage,1,0.0,889.25,59.68
+CA-2017-000204,10/03/2014,14/03/2014,Second Class,Consumer,Central,Office Supplies,Binders,2,0.0,335.1,340.51
+CA-2017-000205,10/03/2014,14/03/2014,First Class,Corporate,South,Technology,Copiers,13,0.5,377.07,-80.68
+CA-2017-000206,10/03/2014,14/03/2014,Same Day,Corporate,East,Office Supplies,Binders,7,0.4,412.56,69.16
+CA-2017-000207,11/03/2014,15/03/2014,Standard Class,Corporate,Central,Technology,Phones,4,0.1,779.55,42.87
+CA-2017-000208,11/03/2014,15/03/2014,Standard Class,Corporate,East,Furniture,Bookcases,8,0.3,111.79,102.26
+CA-2017-000209,11/03/2014,15/03/2014,Same Day,Home Office,Central,Furniture,Furnishings,11,0.5,801.61,347.25
+CA-2017-000210,12/03/2014,16/03/2014,Standard Class,Consumer,West,Furniture,Furnishings,13,0.3,1028.3,138.92
+CA-2017-000211,12/03/2014,16/03/2014,Second Class,Home Office,Central,Furniture,Chairs,3,0.4,971.76,355.81
+CA-2017-000212,12/03/2014,16/03/2014,Same Day,Consumer,South,Technology,Accessories,6,0.4,771.74,203.54
+CA-2017-000213,13/03/2014,17/03/2014,First Class,Consumer,Central,Furniture,Bookcases,9,0.1,1679.9,39.45
+CA-2017-000214,13/03/2014,17/03/2014,Same Day,Corporate,East,Office Supplies,Storage,1,0.1,299.2,366.99
+CA-2017-000215,13/03/2014,17/03/2014,Second Class,Home Office,East,Office Supplies,Storage,1,0.0,1016.34,-33.2
+CA-2017-000216,14/03/2014,18/03/2014,Second Class,Corporate,Central,Office Supplies,Storage,8,0.3,133.46,-42.93
+CA-2017-000217,14/03/2014,18/03/2014,Same Day,Home Office,South,Technology,Copiers,3,0.3,151.6,153.15
+CA-2017-000218,14/03/2014,18/03/2014,Same Day,Consumer,West,Furniture,Furnishings,5,0.4,1151.99,-17.41
+CA-2017-000219,15/03/2014,19/03/2014,Standard Class,Corporate,South,Furniture,Tables,1,0.0,1136.38,-193.64
+CA-2017-000220,15/03/2014,19/03/2014,Second Class,Corporate,West,Furniture,Bookcases,5,0.5,1757.29,253.81
+CA-2017-000221,15/03/2014,19/03/2014,Same Day,Consumer,East,Technology,Machines,11,0.3,1120.17,157.77
+CA-2017-000222,16/03/2014,20/03/2014,Same Day,Consumer,South,Office Supplies,Binders,6,0.0,1919.98,111.86
+CA-2017-000223,16/03/2014,20/03/2014,Second Class,Consumer,West,Office Supplies,Envelopes,8,0.0,106.9,476.88
+CA-2017-000224,16/03/2014,20/03/2014,Same Day,Corporate,Central,Furniture,Bookcases,13,0.4,205.04,199.84
+CA-2017-000225,17/03/2014,21/03/2014,Standard Class,Home Office,East,Office Supplies,Paper,3,0.0,97.69,404.4
+CA-2017-000226,17/03/2014,21/03/2014,Second Class,Corporate,Central,Office Supplies,Paper,3,0.1,378.7,-102.38
+CA-2017-000227,17/03/2014,21/03/2014,Standard Class,Home Office,East,Technology,Copiers,12,0.1,1087.13,198.44
+CA-2017-000228,18/03/2014,22/03/2014,Standard Class,Corporate,South,Technology,Accessories,11,0.2,1294.69,407.59
+CA-2017-000229,18/03/2014,22/03/2014,Standard Class,Corporate,South,Technology,Accessories,11,0.4,100.71,208.17
+CA-2017-000230,18/03/2014,22/03/2014,Standard Class,Consumer,East,Technology,Copiers,10,0.5,1892.48,302.61
+CA-2017-000231,19/03/2014,23/03/2014,Second Class,Home Office,East,Furniture,Bookcases,9,0.2,1685.91,60.43
+CA-2017-000232,19/03/2014,23/03/2014,Standard Class,Corporate,East,Technology,Machines,4,0.1,600.26,-135.29
+CA-2017-000233,19/03/2014,23/03/2014,Standard Class,Corporate,South,Office Supplies,Paper,4,0.2,163.6,120.53
+CA-2017-000234,20/03/2014,24/03/2014,Same Day,Consumer,West,Furniture,Tables,12,0.4,348.08,76.14
+CA-2017-000235,20/03/2014,24/03/2014,Second Class,Consumer,Central,Office Supplies,Storage,7,0.4,262.62,406.94
+CA-2017-000236,20/03/2014,24/03/2014,Second Class,Home Office,Central,Office Supplies,Envelopes,2,0.0,255.33,-29.2
+CA-2017-000237,21/03/2014,25/03/2014,First Class,Corporate,South,Office Supplies,Paper,8,0.3,1041.94,476.71
+CA-2017-000238,21/03/2014,25/03/2014,Second Class,Home Office,Central,Technology,Phones,6,0.0,499.24,470.7
+CA-2017-000239,21/03/2014,25/03/2014,Second Class,Corporate,East,Technology,Copiers,3,0.4,722.7,-26.66
+CA-2017-000240,22/03/2014,26/03/2014,First Class,Home Office,West,Furniture,Tables,9,0.1,1979.12,43.64
+CA-2017-000241,22/03/2014,26/03/2014,Second Class,Consumer,Central,Furniture,Tables,5,0.5,1371.79,426.89
+CA-2017-000242,22/03/2014,26/03/2014,Second Class,Corporate,West,Technology,Phones,8,0.1,1898.47,476.64
+CA-2017-000243,23/03/2014,27/03/2014,Second Class,Home Office,East,Office Supplies,Binders,7,0.0,293.69,110.41
+CA-2017-000244,23/03/2014,27/03/2014,Second Class,Consumer,Central,Furniture,Bookcases,8,0.5,770.46,24.7
+CA-2017-000245,23/03/2014,27/03/2014,First Class,Consumer,South,Technology,Copiers,7,0.4,1113.92,168.27
+CA-2017-000246,24/03/2014,28/03/2014,Second Class,Home Office,West,Technology,Copiers,3,0.1,162.75,281.44
+CA-2017-000247,24/03/2014,28/03/2014,Second Class,Corporate,East,Technology,Machines,2,0.4,18.33,-8.57
+CA-2017-000248,24/03/2014,28/03/2014,First Class,Corporate,West,Office Supplies,Envelopes,7,0.5,1344.16,315.53
+CA-2017-000249,25/03/2014,29/03/2014,Same Day,Consumer,Central,Technology,Copiers,3,0.5,1287.22,-163.84
+CA-2017-000250,25/03/2014,29/03/2014,Standard Class,Corporate,Central,Technology,Copiers,3,0.1,827.47,-165.49
+CA-2017-000251,25/03/2014,29/03/2014,Same Day,Corporate,South,Technology,Copiers,2,0.4,984.39,70.4
+CA-2017-000252,26/03/2014,30/03/2014,First Class,Corporate,East,Technology,Copiers,4,0.2,836.73,47.43
+CA-2017-000253,26/03/2014,30/03/2014,Standard Class,Consumer,East,Furniture,Chairs,8,0.4,57.77,20.94
+CA-2017-000254,26/03/2014,30/03/2014,First Class,Home Office,South,Furniture,Furnishings,12,0.5,677.39,143.71
+CA-2017-000255,27/03/2014,31/03/2014,First Class,Corporate,South,Technology,Phones,1,0.4,362.39,24.51
+CA-2017-000256,27/03/2014,31/03/2014,Second Class,Consumer,East,Office Supplies,Envelopes,1,0.0,205.86,-65.42
+CA-2017-000257,27/03/2014,31/03/2014,Standard Class,Consumer,West,Furniture,Bookcases,12,0.2,1913.87,16.63
+CA-2017-000258,28/03/2014,01/04/2014,Second Class,Home Office,West,Technology,Accessories,5,0.3,1202.73,482.43
+CA-2017-000259,28/03/2014,01/04/2014,Standard Class,Corporate,South,Furniture,Chairs,11,0.0,1460.03,87.78
+CA-2017-000260,28/03/2014,01/04/2014,First Class,Corporate,West,Furniture,Furnishings,5,0.3,637.57,111.3
+CA-2017-000261,29/03/2014,02/04/2014,First Class,Home Office,East,Office Supplies,Storage,11,0.1,792.36,203.58
+CA-2017-000262,29/03/2014,02/04/2014,Same Day,Home Office,Central,Technology,Accessories,12,0.3,481.48,488.34
+CA-2017-000263,29/03/2014,02/04/2014,Standard Class,Consumer,Central,Technology,Phones,1,0.4,202.96,-30.88
+CA-2017-000264,30/03/2014,03/04/2014,Second Class,Consumer,West,Office Supplies,Paper,6,0.3,366.27,276.9
+CA-2017-000265,30/03/2014,03/04/2014,Same Day,Home Office,South,Office Supplies,Storage,1,0.5,1597.05,301.19
+CA-2017-000266,30/03/2014,03/04/2014,Same Day,Corporate,South,Technology,Phones,5,0.0,1358.32,225.13
+CA-2017-000267,31/03/2014,04/04/2014,Same Day,Consumer,South,Technology,Accessories,9,0.0,1098.39,-138.0
+CA-2017-000268,31/03/2014,04/04/2014,Second Class,Consumer,South,Office Supplies,Envelopes,12,0.3,955.43,273.81
+CA-2017-000269,31/03/2014,04/04/2014,Same Day,Corporate,South,Furniture,Chairs,5,0.0,1845.64,-155.13
+CA-2017-000270,01/04/2014,05/04/2014,Second Class,Consumer,West,Furniture,Tables,6,0.5,154.74,217.3
+CA-2017-000271,01/04/2014,05/04/2014,Same Day,Corporate,Central,Office Supplies,Storage,8,0.0,568.4,317.71
+CA-2017-000272,01/04/2014,05/04/2014,Second Class,Corporate,Central,Furniture,Bookcases,11,0.3,706.38,-52.32
+CA-2017-000273,02/04/2014,06/04/2014,First Class,Corporate,West,Office Supplies,Binders,1,0.2,1567.03,389.14
+CA-2017-000274,02/04/2014,06/04/2014,First Class,Home Office,South,Furniture,Tables,2,0.2,1985.1,-178.75
+CA-2017-000275,02/04/2014,06/04/2014,First Class,Home Office,West,Furniture,Chairs,9,0.1,488.93,390.67
+CA-2017-000276,03/04/2014,07/04/2014,First Class,Home Office,Central,Technology,Phones,3,0.0,1749.87,122.23
+CA-2017-000277,03/04/2014,07/04/2014,First Class,Corporate,East,Technology,Accessories,6,0.3,1662.94,-47.69
+CA-2017-000278,03/04/2014,07/04/2014,Same Day,Corporate,West,Furniture,Tables,5,0.0,457.07,-106.36
+CA-2017-000279,04/04/2014,08/04/2014,Same Day,Home Office,South,Furniture,Furnishings,11,0.4,804.67,467.32
+CA-2017-000280,04/04/2014,08/04/2014,Same Day,Consumer,Central,Technology,Accessories,2,0.5,825.25,-149.13
+CA-2017-000281,04/04/2014,08/04/2014,Second Class,Corporate,Central,Technology,Machines,7,0.0,1956.66,-60.63
+CA-2017-000282,05/04/2014,09/04/2014,Second Class,Consumer,Central,Technology,Phones,4,0.0,369.97,43.48
+CA-2017-000283,05/04/2014,09/04/2014,Second Class,Consumer,Central,Office Supplies,Binders,1,0.2,1600.32,234.16
+CA-2017-000284,05/04/2014,09/04/2014,Second Class,Corporate,South,Furniture,Bookcases,13,0.5,675.04,181.36
+CA-2017-000285,06/04/2014,10/04/2014,First Class,Corporate,East,Technology,Accessories,4,0.3,1464.43,-112.05
+CA-2017-000286,06/04/2014,10/04/2014,First Class,Consumer,Central,Furniture,Bookcases,6,0.0,845.82,2.81
+CA-2017-000287,06/04/2014,10/04/2014,First Class,Consumer,West,Office Supplies,Storage,7,0.2,1160.94,-32.87
+CA-2017-000288,07/04/2014,11/04/2014,Standard Class,Home Office,East,Office Supplies,Envelopes,7,0.1,1666.9,-50.52
+CA-2017-000289,07/04/2014,11/04/2014,Same Day,Home Office,Central,Technology,Machines,7,0.5,1610.29,87.8
+CA-2017-000290,07/04/2014,11/04/2014,Second Class,Corporate,East,Office Supplies,Binders,3,0.2,1734.18,292.82
+CA-2017-000291,08/04/2014,12/04/2014,Second Class,Home Office,West,Furniture,Bookcases,6,0.2,128.64,-47.78
+CA-2017-000292,08/04/2014,12/04/2014,First Class,Home Office,Central,Technology,Phones,13,0.2,1387.18,56.68
+CA-2017-000293,08/04/2014,12/04/2014,Second Class,Home Office,West,Furniture,Chairs,8,0.0,288.57,73.64
+CA-2017-000294,09/04/2014,13/04/2014,Second Class,Home Office,South,Furniture,Chairs,4,0.0,837.48,483.52
+CA-2017-000295,09/04/2014,13/04/2014,Same Day,Consumer,Central,Office Supplies,Paper,13,0.1,1101.69,468.27
+CA-2017-000296,09/04/2014,13/04/2014,First Class,Corporate,Central,Office Supplies,Envelopes,8,0.4,811.45,360.1
+CA-2017-000297,10/04/2014,14/04/2014,Same Day,Home Office,Central,Office Supplies,Binders,2,0.4,1044.03,-30.84
+CA-2017-000298,10/04/2014,14/04/2014,Standard Class,Consumer,Central,Office Supplies,Binders,10,0.4,1993.09,-152.37
+CA-2017-000299,10/04/2014,14/04/2014,Standard Class,Consumer,South,Office Supplies,Paper,9,0.5,279.08,21.83
+CA-2017-000300,11/04/2014,15/04/2014,Standard Class,Consumer,Central,Technology,Phones,9,0.5,1354.16,-13.24
+CA-2017-000301,11/04/2014,15/04/2014,First Class,Home Office,East,Furniture,Bookcases,8,0.1,798.04,154.15
+CA-2017-000302,11/04/2014,15/04/2014,Second Class,Home Office,Central,Furniture,Bookcases,10,0.5,274.69,344.41
+CA-2017-000303,12/04/2014,16/04/2014,First Class,Corporate,South,Furniture,Furnishings,13,0.4,325.89,400.83
+CA-2017-000304,12/04/2014,16/04/2014,First Class,Home Office,Central,Furniture,Chairs,10,0.4,1899.05,391.4
+CA-2017-000305,12/04/2014,16/04/2014,Second Class,Home Office,East,Office Supplies,Paper,1,0.2,1760.41,51.77
+CA-2017-000306,13/04/2014,17/04/2014,Same Day,Consumer,South,Furniture,Bookcases,2,0.5,1815.01,281.06
+CA-2017-000307,13/04/2014,17/04/2014,Standard Class,Corporate,South,Technology,Accessories,6,0.0,1983.15,18.98
+CA-2017-000308,13/04/2014,17/04/2014,Same Day,Home Office,East,Technology,Accessories,10,0.0,424.55,-157.37
+CA-2017-000309,14/04/2014,18/04/2014,Standard Class,Home Office,East,Furniture,Bookcases,5,0.2,717.32,291.1
+CA-2017-000310,14/04/2014,18/04/2014,First Class,Consumer,East,Furniture,Tables,12,0.2,1341.75,-193.12
+CA-2017-000311,14/04/2014,18/04/2014,Standard Class,Consumer,East,Technology,Machines,9,0.2,972.77,86.43
+CA-2017-000312,15/04/2014,19/04/2014,First Class,Home Office,East,Technology,Accessories,5,0.0,842.6,30.57
+CA-2017-000313,15/04/2014,19/04/2014,Same Day,Corporate,South,Office Supplies,Storage,2,0.4,722.04,285.36
+CA-2017-000314,15/04/2014,19/04/2014,First Class,Corporate,South,Technology,Phones,10,0.2,1191.62,336.37
+CA-2017-000315,16/04/2014,20/04/2014,Same Day,Consumer,Central,Office Supplies,Envelopes,4,0.1,1155.43,12.87
+CA-2017-000316,16/04/2014,20/04/2014,Second Class,Consumer,Central,Office Supplies,Storage,9,0.2,331.3,368.14
+CA-2017-000317,16/04/2014,20/04/2014,Second Class,Home Office,West,Office Supplies,Storage,1,0.3,948.76,5.74
+CA-2017-000318,17/04/2014,21/04/2014,Second Class,Consumer,Central,Office Supplies,Envelopes,11,0.2,1111.41,112.43
+CA-2017-000319,17/04/2014,21/04/2014,First Class,Home Office,Central,Office Supplies,Storage,1,0.0,1144.87,308.91
+CA-2017-000320,17/04/2014,21/04/2014,Second Class,Corporate,East,Furniture,Bookcases,12,0.5,428.11,285.04
+CA-2017-000321,18/04/2014,22/04/2014,Standard Class,Corporate,East,Technology,Accessories,7,0.2,1487.12,491.16
+CA-2017-000322,18/04/2014,22/04/2014,Same Day,Home Office,Central,Office Supplies,Envelopes,11,0.5,60.15,-42.39
+CA-2017-000323,18/04/2014,22/04/2014,Same Day,Consumer,West,Technology,Phones,3,0.3,716.12,263.62
+CA-2017-000324,19/04/2014,23/04/2014,Standard Class,Corporate,East,Technology,Machines,10,0.1,1562.62,226.78
+CA-2017-000325,19/04/2014,23/04/2014,First Class,Consumer,Central,Office Supplies,Envelopes,2,0.5,1132.15,440.57
+CA-2017-000326,19/04/2014,23/04/2014,First Class,Corporate,Central,Furniture,Tables,9,0.4,529.71,-90.55
+CA-2017-000327,20/04/2014,24/04/2014,Same Day,Home Office,South,Office Supplies,Binders,3,0.2,1392.96,326.26
+CA-2017-000328,20/04/2014,24/04/2014,Second Class,Home Office,West,Furniture,Furnishings,2,0.3,1139.11,197.79
+CA-2017-000329,20/04/2014,24/04/2014,First Class,Home Office,South,Technology,Phones,12,0.3,1594.52,-7.73
+CA-2017-000330,21/04/2014,25/04/2014,First Class,Corporate,West,Furniture,Chairs,8,0.5,1472.7,132.1
+CA-2017-000331,21/04/2014,25/04/2014,Standard Class,Consumer,East,Furniture,Chairs,10,0.1,1224.11,33.64
+CA-2017-000332,21/04/2014,25/04/2014,Standard Class,Consumer,West,Furniture,Bookcases,6,0.0,981.47,205.52
+CA-2017-000333,22/04/2014,26/04/2014,Second Class,Consumer,Central,Technology,Machines,6,0.2,275.03,422.3
+CA-2017-000334,22/04/2014,26/04/2014,First Class,Corporate,Central,Technology,Accessories,10,0.3,530.05,198.51
+CA-2017-000335,22/04/2014,26/04/2014,First Class,Corporate,West,Furniture,Tables,11,0.1,844.01,242.21
+CA-2017-000336,23/04/2014,27/04/2014,Standard Class,Corporate,West,Furniture,Furnishings,7,0.4,1202.61,163.12
+CA-2017-000337,23/04/2014,27/04/2014,First Class,Corporate,West,Office Supplies,Paper,7,0.3,1032.28,-164.18
+CA-2017-000338,23/04/2014,27/04/2014,Same Day,Corporate,South,Furniture,Chairs,11,0.1,583.49,-37.0
+CA-2017-000339,24/04/2014,28/04/2014,Standard Class,Consumer,West,Office Supplies,Binders,13,0.0,22.86,144.4
+CA-2017-000340,24/04/2014,28/04/2014,Second Class,Corporate,East,Furniture,Bookcases,6,0.0,997.52,17.16
+CA-2017-000341,24/04/2014,28/04/2014,Standard Class,Corporate,South,Office Supplies,Binders,4,0.3,578.4,-72.77
+CA-2017-000342,25/04/2014,29/04/2014,First Class,Consumer,South,Technology,Copiers,11,0.3,1471.87,152.89
+CA-2017-000343,25/04/2014,29/04/2014,Second Class,Corporate,West,Furniture,Chairs,9,0.5,57.65,25.97
+CA-2017-000344,25/04/2014,29/04/2014,Standard Class,Consumer,East,Furniture,Chairs,6,0.2,1173.81,-19.32
+CA-2017-000345,26/04/2014,30/04/2014,Same Day,Consumer,South,Furniture,Furnishings,4,0.1,1883.53,124.79
+CA-2017-000346,26/04/2014,30/04/2014,Same Day,Home Office,Central,Furniture,Tables,12,0.3,357.07,-106.7
+CA-2017-000347,26/04/2014,30/04/2014,Standard Class,Home Office,South,Office Supplies,Paper,3,0.2,948.58,449.42
+CA-2017-000348,27/04/2014,01/05/2014,Same Day,Home Office,West,Furniture,Furnishings,4,0.5,191.93,407.39
+CA-2017-000349,27/04/2014,01/05/2014,Same Day,Home Office,East,Technology,Machines,3,0.2,1255.11,295.33
+CA-2017-000350,27/04/2014,01/05/2014,Same Day,Corporate,West,Technology,Phones,2,0.3,1105.56,-125.65
+CA-2017-000351,28/04/2014,02/05/2014,Second Class,Home Office,Central,Furniture,Furnishings,5,0.0,820.66,343.11
+CA-2017-000352,28/04/2014,02/05/2014,Same Day,Consumer,Central,Technology,Phones,2,0.1,1047.54,365.57
+CA-2017-000353,28/04/2014,02/05/2014,Same Day,Corporate,Central,Furniture,Bookcases,6,0.1,1794.18,337.44
+CA-2017-000354,29/04/2014,03/05/2014,Same Day,Home Office,West,Furniture,Chairs,3,0.0,400.63,-120.22
+CA-2017-000355,29/04/2014,03/05/2014,Second Class,Consumer,South,Technology,Copiers,6,0.3,54.9,250.74
+CA-2017-000356,29/04/2014,03/05/2014,Standard Class,Corporate,West,Furniture,Chairs,11,0.1,1724.71,384.03
+CA-2017-000357,30/04/2014,04/05/2014,First Class,Corporate,East,Technology,Accessories,10,0.3,1158.46,204.15
+CA-2017-000358,30/04/2014,04/05/2014,Same Day,Home Office,South,Office Supplies,Storage,9,0.5,1782.41,252.49
+CA-2017-000359,30/04/2014,04/05/2014,Standard Class,Corporate,Central,Furniture,Bookcases,1,0.3,1197.92,120.85
+CA-2017-000360,01/05/2014,05/05/2014,Same Day,Consumer,West,Office Supplies,Storage,6,0.2,1622.22,170.1
+CA-2017-000361,01/05/2014,05/05/2014,Second Class,Corporate,Central,Technology,Copiers,9,0.0,865.05,-175.94
+CA-2017-000362,01/05/2014,05/05/2014,Standard Class,Consumer,Central,Office Supplies,Storage,11,0.3,1502.22,247.27
+CA-2017-000363,02/05/2014,06/05/2014,Second Class,Corporate,East,Office Supplies,Paper,4,0.5,1826.95,-142.99
+CA-2017-000364,02/05/2014,06/05/2014,Same Day,Home Office,South,Technology,Copiers,11,0.4,1148.52,104.51
+CA-2017-000365,02/05/2014,06/05/2014,Same Day,Consumer,East,Office Supplies,Paper,12,0.0,369.76,4.86
+CA-2017-000366,03/05/2014,07/05/2014,Second Class,Corporate,East,Office Supplies,Binders,2,0.1,544.91,181.8
+CA-2017-000367,03/05/2014,07/05/2014,First Class,Corporate,East,Technology,Phones,13,0.2,405.3,-106.61
+CA-2017-000368,03/05/2014,07/05/2014,Second Class,Corporate,Central,Office Supplies,Binders,4,0.1,501.25,284.15
+CA-2017-000369,04/05/2014,08/05/2014,Same Day,Consumer,East,Technology,Phones,1,0.5,619.77,356.51
+CA-2017-000370,04/05/2014,08/05/2014,Second Class,Consumer,East,Office Supplies,Paper,3,0.5,1114.72,-85.65
+CA-2017-000371,04/05/2014,08/05/2014,First Class,Consumer,South,Technology,Copiers,10,0.1,1180.1,-126.98
+CA-2017-000372,05/05/2014,09/05/2014,Second Class,Home Office,South,Technology,Copiers,9,0.0,858.73,-98.14
+CA-2017-000373,05/05/2014,09/05/2014,First Class,Home Office,East,Office Supplies,Storage,10,0.1,1234.69,413.99
+CA-2017-000374,05/05/2014,09/05/2014,First Class,Consumer,South,Office Supplies,Paper,5,0.3,172.33,169.73
+CA-2017-000375,06/05/2014,10/05/2014,Second Class,Corporate,South,Office Supplies,Binders,11,0.1,184.7,127.08
+CA-2017-000376,06/05/2014,10/05/2014,Second Class,Home Office,East,Furniture,Tables,6,0.2,351.94,-125.3
+CA-2017-000377,06/05/2014,10/05/2014,Standard Class,Consumer,Central,Furniture,Bookcases,3,0.2,1040.97,254.69
+CA-2017-000378,07/05/2014,11/05/2014,Same Day,Corporate,East,Furniture,Bookcases,5,0.4,435.85,407.6
+CA-2017-000379,07/05/2014,11/05/2014,First Class,Home Office,South,Technology,Accessories,11,0.2,573.74,379.73
+CA-2017-000380,07/05/2014,11/05/2014,Standard Class,Corporate,Central,Office Supplies,Paper,8,0.1,806.62,238.24
+CA-2017-000381,08/05/2014,12/05/2014,Second Class,Corporate,West,Technology,Accessories,6,0.2,1625.61,-147.3
+CA-2017-000382,08/05/2014,12/05/2014,Same Day,Corporate,Central,Furniture,Furnishings,4,0.0,37.59,-121.32
+CA-2017-000383,08/05/2014,12/05/2014,Standard Class,Corporate,South,Office Supplies,Binders,2,0.2,1302.26,-165.48
+CA-2017-000384,09/05/2014,13/05/2014,First Class,Home Office,Central,Technology,Accessories,9,0.3,1341.06,-19.76
+CA-2017-000385,09/05/2014,13/05/2014,Standard Class,Home Office,East,Office Supplies,Paper,13,0.0,1599.33,-105.04
+CA-2017-000386,09/05/2014,13/05/2014,First Class,Home Office,West,Technology,Accessories,12,0.4,1866.18,-17.97
+CA-2017-000387,10/05/2014,14/05/2014,Second Class,Consumer,West,Office Supplies,Storage,1,0.3,50.07,69.54
+CA-2017-000388,10/05/2014,14/05/2014,Same Day,Home Office,West,Furniture,Bookcases,1,0.1,316.03,460.09
+CA-2017-000389,10/05/2014,14/05/2014,Same Day,Corporate,South,Furniture,Furnishings,13,0.1,1773.48,227.26
+CA-2017-000390,11/05/2014,15/05/2014,Same Day,Home Office,South,Office Supplies,Binders,4,0.1,922.45,384.48
+CA-2017-000391,11/05/2014,15/05/2014,Second Class,Corporate,West,Technology,Copiers,7,0.3,1133.54,297.25
+CA-2017-000392,11/05/2014,15/05/2014,First Class,Consumer,Central,Furniture,Chairs,1,0.3,1329.42,-121.25
+CA-2017-000393,12/05/2014,16/05/2014,Second Class,Corporate,West,Furniture,Bookcases,9,0.3,1361.34,315.14
+CA-2017-000394,12/05/2014,16/05/2014,Same Day,Corporate,Central,Furniture,Bookcases,4,0.0,1864.16,-7.43
+CA-2017-000395,12/05/2014,16/05/2014,Second Class,Corporate,Central,Office Supplies,Storage,3,0.5,1993.93,247.38
+CA-2017-000396,13/05/2014,17/05/2014,Second Class,Consumer,South,Office Supplies,Envelopes,1,0.0,1443.11,38.67
+CA-2017-000397,13/05/2014,17/05/2014,Second Class,Home Office,Central,Technology,Accessories,10,0.1,581.57,498.37
+CA-2017-000398,13/05/2014,17/05/2014,First Class,Home Office,West,Technology,Accessories,4,0.5,1760.71,-15.51
+CA-2017-000399,14/05/2014,18/05/2014,Standard Class,Consumer,South,Technology,Machines,9,0.2,107.95,-4.61
+CA-2017-000400,14/05/2014,18/05/2014,Standard Class,Corporate,East,Office Supplies,Paper,13,0.1,469.85,451.47
+CA-2017-000401,14/05/2014,18/05/2014,Second Class,Home Office,East,Office Supplies,Paper,10,0.4,1795.8,-182.75
+CA-2017-000402,15/05/2014,19/05/2014,Standard Class,Consumer,South,Technology,Copiers,6,0.0,519.82,287.68
+CA-2017-000403,15/05/2014,19/05/2014,Standard Class,Home Office,West,Technology,Phones,6,0.3,449.1,307.73
+CA-2017-000404,15/05/2014,19/05/2014,Second Class,Consumer,East,Office Supplies,Storage,1,0.0,284.87,385.47
+CA-2017-000405,16/05/2014,20/05/2014,Second Class,Corporate,East,Technology,Machines,10,0.3,1719.63,482.11
+CA-2017-000406,16/05/2014,20/05/2014,Same Day,Home Office,Central,Furniture,Furnishings,2,0.5,1005.12,482.92
+CA-2017-000407,16/05/2014,20/05/2014,Standard Class,Consumer,Central,Office Supplies,Envelopes,11,0.4,1353.04,-154.31
+CA-2017-000408,17/05/2014,21/05/2014,First Class,Home Office,West,Technology,Accessories,6,0.5,485.74,375.29
+CA-2017-000409,17/05/2014,21/05/2014,Second Class,Home Office,South,Office Supplies,Storage,2,0.4,1518.5,252.42
+CA-2017-000410,17/05/2014,21/05/2014,Same Day,Home Office,West,Furniture,Chairs,3,0.0,1522.41,253.14
+CA-2017-000411,18/05/2014,22/05/2014,First Class,Home Office,South,Office Supplies,Envelopes,4,0.3,632.07,-110.16
+CA-2017-000412,18/05/2014,22/05/2014,Standard Class,Consumer,East,Office Supplies,Binders,11,0.5,827.26,255.13
+CA-2017-000413,18/05/2014,22/05/2014,Same Day,Corporate,Central,Office Supplies,Binders,5,0.4,427.28,487.74
+CA-2017-000414,19/05/2014,23/05/2014,Second Class,Consumer,West,Office Supplies,Storage,9,0.1,1953.36,438.27
+CA-2017-000415,19/05/2014,23/05/2014,First Class,Consumer,West,Furniture,Bookcases,12,0.1,1294.75,107.39
+CA-2017-000416,19/05/2014,23/05/2014,Second Class,Consumer,South,Office Supplies,Envelopes,4,0.5,1869.74,-172.04
+CA-2017-000417,20/05/2014,24/05/2014,Standard Class,Corporate,South,Office Supplies,Storage,13,0.3,613.74,53.61
+CA-2017-000418,20/05/2014,24/05/2014,First Class,Home Office,West,Technology,Machines,11,0.5,1565.96,378.47
+CA-2017-000419,20/05/2014,24/05/2014,Standard Class,Home Office,South,Office Supplies,Storage,9,0.0,1534.06,291.05
+CA-2017-000420,21/05/2014,25/05/2014,Standard Class,Home Office,West,Technology,Phones,11,0.4,1386.39,121.54
+CA-2017-000421,21/05/2014,25/05/2014,Same Day,Corporate,West,Furniture,Furnishings,10,0.0,1931.62,-161.43
+CA-2017-000422,21/05/2014,25/05/2014,Second Class,Home Office,West,Furniture,Tables,3,0.1,793.18,98.83
+CA-2017-000423,22/05/2014,26/05/2014,First Class,Corporate,East,Furniture,Chairs,8,0.4,270.13,128.32
+CA-2017-000424,22/05/2014,26/05/2014,Standard Class,Home Office,South,Furniture,Bookcases,12,0.5,1346.7,449.99
+CA-2017-000425,22/05/2014,26/05/2014,Standard Class,Home Office,Central,Technology,Phones,1,0.0,1461.33,248.76
+CA-2017-000426,23/05/2014,27/05/2014,First Class,Consumer,Central,Office Supplies,Storage,11,0.2,1154.37,18.16
+CA-2017-000427,23/05/2014,27/05/2014,Standard Class,Corporate,South,Furniture,Bookcases,9,0.3,421.57,167.72
+CA-2017-000428,23/05/2014,27/05/2014,Same Day,Consumer,West,Office Supplies,Binders,9,0.3,1013.87,-153.76
+CA-2017-000429,24/05/2014,28/05/2014,Same Day,Consumer,Central,Technology,Copiers,10,0.2,631.26,480.8
+CA-2017-000430,24/05/2014,28/05/2014,Same Day,Consumer,Central,Technology,Machines,2,0.1,860.66,52.04
+CA-2017-000431,24/05/2014,28/05/2014,Same Day,Corporate,South,Technology,Copiers,4,0.4,1293.98,134.51
+CA-2017-000432,25/05/2014,29/05/2014,Standard Class,Corporate,Central,Furniture,Tables,13,0.3,1492.98,48.7
+CA-2017-000433,25/05/2014,29/05/2014,First Class,Home Office,West,Office Supplies,Storage,8,0.2,472.13,277.76
+CA-2017-000434,25/05/2014,29/05/2014,First Class,Consumer,South,Office Supplies,Envelopes,7,0.5,816.6,263.56
+CA-2017-000435,26/05/2014,30/05/2014,First Class,Home Office,West,Office Supplies,Envelopes,1,0.2,545.63,300.73
+CA-2017-000436,26/05/2014,30/05/2014,First Class,Consumer,Central,Technology,Accessories,5,0.1,405.28,-12.3
+CA-2017-000437,26/05/2014,30/05/2014,Second Class,Corporate,Central,Furniture,Furnishings,7,0.1,1568.94,20.97
+CA-2017-000438,27/05/2014,31/05/2014,First Class,Corporate,West,Technology,Copiers,4,0.0,1819.41,-112.32
+CA-2017-000439,27/05/2014,31/05/2014,Second Class,Corporate,East,Technology,Accessories,1,0.3,746.76,258.86
+CA-2017-000440,27/05/2014,31/05/2014,Second Class,Consumer,Central,Office Supplies,Storage,9,0.0,1505.05,-172.14
+CA-2017-000441,28/05/2014,01/06/2014,Same Day,Corporate,East,Technology,Copiers,5,0.2,1795.02,218.38
+CA-2017-000442,28/05/2014,01/06/2014,Second Class,Consumer,Central,Office Supplies,Envelopes,11,0.4,1693.79,408.79
+CA-2017-000443,28/05/2014,01/06/2014,Standard Class,Home Office,East,Furniture,Furnishings,2,0.4,373.8,423.58
+CA-2017-000444,29/05/2014,02/06/2014,Second Class,Consumer,East,Office Supplies,Binders,8,0.1,1913.02,114.33
+CA-2017-000445,29/05/2014,02/06/2014,Same Day,Home Office,East,Furniture,Tables,11,0.4,759.59,121.51
+CA-2017-000446,29/05/2014,02/06/2014,Second Class,Consumer,West,Office Supplies,Binders,13,0.4,685.09,-146.12
+CA-2017-000447,30/05/2014,03/06/2014,Standard Class,Home Office,East,Technology,Accessories,2,0.4,134.24,269.54
+CA-2017-000448,30/05/2014,03/06/2014,Standard Class,Corporate,East,Technology,Machines,3,0.2,977.49,374.88
+CA-2017-000449,30/05/2014,03/06/2014,Standard Class,Home Office,East,Furniture,Bookcases,10,0.4,226.94,-28.74
+CA-2017-000450,31/05/2014,04/06/2014,Same Day,Corporate,Central,Furniture,Furnishings,1,0.5,504.59,94.91
+CA-2017-000451,31/05/2014,04/06/2014,Same Day,Corporate,East,Furniture,Tables,11,0.4,640.72,387.19
+CA-2017-000452,31/05/2014,04/06/2014,First Class,Home Office,Central,Office Supplies,Storage,2,0.4,1619.56,413.98
+CA-2017-000453,01/06/2014,05/06/2014,Same Day,Consumer,East,Office Supplies,Paper,7,0.0,1752.22,-29.77
+CA-2017-000454,01/06/2014,05/06/2014,Standard Class,Consumer,East,Furniture,Bookcases,10,0.2,611.91,185.4
+CA-2017-000455,01/06/2014,05/06/2014,Standard Class,Consumer,West,Technology,Phones,2,0.1,1718.81,-65.25
+CA-2017-000456,02/06/2014,06/06/2014,Same Day,Consumer,Central,Office Supplies,Storage,6,0.0,1715.89,-128.68
+CA-2017-000457,02/06/2014,06/06/2014,Second Class,Consumer,East,Office Supplies,Binders,3,0.3,1531.66,437.78
+CA-2017-000458,02/06/2014,06/06/2014,Same Day,Corporate,Central,Office Supplies,Storage,4,0.2,301.92,374.36
+CA-2017-000459,03/06/2014,07/06/2014,Same Day,Consumer,Central,Furniture,Furnishings,11,0.5,1383.74,332.02
+CA-2017-000460,03/06/2014,07/06/2014,Standard Class,Corporate,South,Furniture,Chairs,13,0.2,1890.6,-165.86
+CA-2017-000461,03/06/2014,07/06/2014,First Class,Corporate,West,Furniture,Bookcases,8,0.3,1368.26,390.61
+CA-2017-000462,04/06/2014,08/06/2014,Standard Class,Corporate,West,Furniture,Furnishings,3,0.3,669.92,106.63
+CA-2017-000463,04/06/2014,08/06/2014,First Class,Home Office,West,Furniture,Chairs,10,0.3,1006.15,39.68
+CA-2017-000464,04/06/2014,08/06/2014,Standard Class,Home Office,South,Technology,Copiers,6,0.1,1294.99,182.53
+CA-2017-000465,05/06/2014,09/06/2014,Same Day,Corporate,South,Technology,Accessories,1,0.4,1026.04,-136.05
+CA-2017-000466,05/06/2014,09/06/2014,Standard Class,Home Office,West,Furniture,Tables,7,0.2,248.71,329.65
+CA-2017-000467,05/06/2014,09/06/2014,Standard Class,Consumer,South,Office Supplies,Binders,8,0.4,631.01,207.7
+CA-2017-000468,06/06/2014,10/06/2014,Standard Class,Consumer,South,Furniture,Bookcases,11,0.4,1606.77,-69.39
+CA-2017-000469,06/06/2014,10/06/2014,Same Day,Corporate,South,Technology,Phones,8,0.5,1724.22,-68.24
+CA-2017-000470,06/06/2014,10/06/2014,Same Day,Consumer,West,Technology,Copiers,3,0.3,283.23,-71.03
+CA-2017-000471,07/06/2014,11/06/2014,Same Day,Corporate,West,Office Supplies,Storage,10,0.1,1905.25,-160.1
+CA-2017-000472,07/06/2014,11/06/2014,Same Day,Corporate,West,Technology,Accessories,1,0.5,664.36,211.46
+CA-2017-000473,07/06/2014,11/06/2014,First Class,Consumer,South,Furniture,Bookcases,9,0.0,1328.0,388.24
+CA-2017-000474,08/06/2014,12/06/2014,First Class,Home Office,West,Office Supplies,Paper,13,0.1,1506.13,-187.75
+CA-2017-000475,08/06/2014,12/06/2014,Second Class,Consumer,South,Furniture,Bookcases,6,0.4,1625.77,-165.7
+CA-2017-000476,08/06/2014,12/06/2014,Same Day,Consumer,East,Furniture,Bookcases,11,0.1,1892.04,200.94
+CA-2017-000477,09/06/2014,13/06/2014,First Class,Corporate,South,Office Supplies,Storage,9,0.3,632.71,373.65
+CA-2017-000478,09/06/2014,13/06/2014,Standard Class,Corporate,Central,Furniture,Furnishings,7,0.0,1718.43,28.72
+CA-2017-000479,09/06/2014,13/06/2014,Same Day,Corporate,West,Technology,Copiers,1,0.3,272.06,44.73
+CA-2017-000480,10/06/2014,14/06/2014,Second Class,Corporate,West,Furniture,Chairs,12,0.0,1413.03,217.44
+CA-2017-000481,10/06/2014,14/06/2014,Second Class,Home Office,Central,Office Supplies,Binders,12,0.5,1486.54,-8.05
+CA-2017-000482,10/06/2014,14/06/2014,Second Class,Home Office,South,Office Supplies,Paper,1,0.4,1358.67,-181.37
+CA-2017-000483,11/06/2014,15/06/2014,Standard Class,Home Office,East,Office Supplies,Envelopes,6,0.0,512.11,314.66
+CA-2017-000484,11/06/2014,15/06/2014,First Class,Corporate,Central,Furniture,Tables,5,0.0,1747.36,237.95
+CA-2017-000485,11/06/2014,15/06/2014,Standard Class,Corporate,Central,Office Supplies,Binders,9,0.0,346.03,206.53
+CA-2017-000486,12/06/2014,16/06/2014,Same Day,Corporate,South,Office Supplies,Paper,2,0.1,116.73,319.18
+CA-2017-000487,12/06/2014,16/06/2014,Second Class,Home Office,West,Furniture,Chairs,8,0.5,1437.76,272.66
+CA-2017-000488,12/06/2014,16/06/2014,Standard Class,Corporate,South,Technology,Copiers,11,0.1,956.2,-55.88
+CA-2017-000489,13/06/2014,17/06/2014,Standard Class,Consumer,Central,Furniture,Bookcases,5,0.4,1699.71,46.74
+CA-2017-000490,13/06/2014,17/06/2014,First Class,Consumer,Central,Office Supplies,Envelopes,2,0.0,772.96,-111.72
+CA-2017-000491,13/06/2014,17/06/2014,First Class,Corporate,West,Office Supplies,Paper,13,0.5,344.87,-109.1
+CA-2017-000492,14/06/2014,18/06/2014,Second Class,Consumer,West,Furniture,Tables,10,0.5,1674.52,273.34
+CA-2017-000493,14/06/2014,18/06/2014,Standard Class,Consumer,West,Technology,Copiers,11,0.2,1102.33,401.02
+CA-2017-000494,14/06/2014,18/06/2014,Standard Class,Home Office,South,Office Supplies,Envelopes,11,0.4,386.5,473.91
+CA-2017-000495,15/06/2014,19/06/2014,First Class,Corporate,West,Office Supplies,Binders,12,0.5,1443.56,239.84
+CA-2017-000496,15/06/2014,19/06/2014,Standard Class,Corporate,Central,Office Supplies,Paper,6,0.0,1027.12,-71.13
+CA-2017-000497,15/06/2014,19/06/2014,Standard Class,Home Office,Central,Furniture,Tables,10,0.0,1212.58,-126.04
+CA-2017-000498,16/06/2014,20/06/2014,Standard Class,Consumer,East,Office Supplies,Envelopes,8,0.5,927.19,369.0
+CA-2017-000499,16/06/2014,20/06/2014,First Class,Consumer,South,Technology,Machines,4,0.1,1659.13,205.13
+CA-2017-000500,16/06/2014,20/06/2014,Second Class,Corporate,East,Office Supplies,Paper,2,0.4,1660.83,232.8
+CA-2017-000501,17/06/2014,21/06/2014,Same Day,Consumer,Central,Office Supplies,Storage,12,0.0,1421.68,347.02
+CA-2017-000502,17/06/2014,21/06/2014,Second Class,Home Office,East,Technology,Copiers,11,0.5,219.75,292.29
+CA-2017-000503,17/06/2014,21/06/2014,Same Day,Home Office,Central,Office Supplies,Envelopes,5,0.0,1679.32,384.12
+CA-2017-000504,18/06/2014,22/06/2014,Standard Class,Corporate,East,Furniture,Chairs,12,0.5,1345.32,-160.65
+CA-2017-000505,18/06/2014,22/06/2014,Second Class,Home Office,West,Furniture,Tables,2,0.4,1397.08,323.26
+CA-2017-000506,18/06/2014,22/06/2014,Same Day,Home Office,East,Furniture,Bookcases,2,0.5,732.34,395.6
+CA-2017-000507,19/06/2014,23/06/2014,First Class,Corporate,West,Technology,Phones,6,0.2,1759.77,0.29
+CA-2017-000508,19/06/2014,23/06/2014,First Class,Home Office,West,Office Supplies,Paper,11,0.5,1453.49,248.31
+CA-2017-000509,19/06/2014,23/06/2014,Second Class,Home Office,South,Furniture,Chairs,10,0.5,234.06,19.91
+CA-2017-000510,20/06/2014,24/06/2014,Second Class,Home Office,West,Technology,Copiers,9,0.4,821.48,470.58
+CA-2017-000511,20/06/2014,24/06/2014,Standard Class,Consumer,West,Office Supplies,Paper,13,0.5,1773.9,-176.6
+CA-2017-000512,20/06/2014,24/06/2014,Second Class,Corporate,East,Technology,Phones,4,0.4,103.92,205.85
+CA-2017-000513,21/06/2014,25/06/2014,Standard Class,Corporate,Central,Furniture,Chairs,6,0.2,1923.22,-83.45
+CA-2017-000514,21/06/2014,25/06/2014,Standard Class,Corporate,South,Furniture,Bookcases,7,0.4,1361.53,298.55
+CA-2017-000515,21/06/2014,25/06/2014,First Class,Consumer,West,Furniture,Chairs,13,0.0,1266.44,-76.88
+CA-2017-000516,22/06/2014,26/06/2014,First Class,Consumer,South,Technology,Accessories,11,0.4,548.41,-35.23
+CA-2017-000517,22/06/2014,26/06/2014,Same Day,Corporate,East,Technology,Accessories,6,0.2,505.1,146.06
+CA-2017-000518,22/06/2014,26/06/2014,First Class,Consumer,West,Furniture,Bookcases,8,0.3,1884.7,440.38
+CA-2017-000519,23/06/2014,27/06/2014,First Class,Corporate,East,Technology,Accessories,4,0.5,603.56,-51.8
+CA-2017-000520,23/06/2014,27/06/2014,Second Class,Consumer,South,Furniture,Furnishings,12,0.4,1553.26,-99.03
+CA-2017-000521,23/06/2014,27/06/2014,First Class,Home Office,East,Furniture,Tables,1,0.5,792.31,331.28
+CA-2017-000522,24/06/2014,28/06/2014,Same Day,Home Office,South,Office Supplies,Paper,7,0.1,287.12,150.43
+CA-2017-000523,24/06/2014,28/06/2014,Second Class,Corporate,East,Technology,Phones,3,0.0,31.32,438.25
+CA-2017-000524,24/06/2014,28/06/2014,Same Day,Consumer,South,Furniture,Chairs,6,0.0,1093.07,-97.37
+CA-2017-000525,25/06/2014,29/06/2014,First Class,Consumer,Central,Furniture,Tables,2,0.1,1951.8,252.15
+CA-2017-000526,25/06/2014,29/06/2014,Same Day,Home Office,East,Technology,Machines,9,0.1,744.58,-36.98
+CA-2017-000527,25/06/2014,29/06/2014,Second Class,Home Office,East,Office Supplies,Binders,1,0.4,720.81,-90.27
+CA-2017-000528,26/06/2014,30/06/2014,Standard Class,Consumer,Central,Office Supplies,Storage,6,0.1,694.74,278.4
+CA-2017-000529,26/06/2014,30/06/2014,Same Day,Consumer,Central,Furniture,Tables,6,0.3,1045.88,215.58
+CA-2017-000530,26/06/2014,30/06/2014,Same Day,Consumer,East,Technology,Accessories,5,0.5,886.92,328.38
+CA-2017-000531,27/06/2014,01/07/2014,Second Class,Consumer,Central,Office Supplies,Envelopes,13,0.5,1761.03,16.62
+CA-2017-000532,27/06/2014,01/07/2014,Second Class,Consumer,West,Technology,Phones,5,0.2,1015.99,113.58
+CA-2017-000533,27/06/2014,01/07/2014,Same Day,Consumer,South,Technology,Accessories,1,0.1,1020.44,83.83
+CA-2017-000534,28/06/2014,02/07/2014,First Class,Corporate,South,Furniture,Furnishings,10,0.1,285.36,488.86
+CA-2017-000535,28/06/2014,02/07/2014,Same Day,Consumer,South,Office Supplies,Binders,12,0.3,1965.65,4.57
+CA-2017-000536,28/06/2014,02/07/2014,Second Class,Home Office,West,Furniture,Tables,5,0.0,507.45,6.37
+CA-2017-000537,29/06/2014,03/07/2014,Standard Class,Corporate,Central,Office Supplies,Paper,2,0.0,155.99,48.18
+CA-2017-000538,29/06/2014,03/07/2014,Standard Class,Consumer,Central,Office Supplies,Binders,7,0.5,1329.66,195.22
+CA-2017-000539,29/06/2014,03/07/2014,First Class,Home Office,East,Office Supplies,Binders,3,0.5,1194.78,-23.37
+CA-2017-000540,30/06/2014,04/07/2014,Same Day,Corporate,Central,Office Supplies,Binders,13,0.4,836.14,440.7
+CA-2017-000541,30/06/2014,04/07/2014,Standard Class,Home Office,East,Office Supplies,Paper,4,0.3,850.16,-14.02
+CA-2017-000542,30/06/2014,04/07/2014,Same Day,Consumer,West,Technology,Accessories,3,0.2,1572.28,427.07
+CA-2017-000543,01/07/2014,05/07/2014,Second Class,Consumer,South,Furniture,Furnishings,3,0.2,399.47,-127.57
+CA-2017-000544,01/07/2014,05/07/2014,Standard Class,Consumer,South,Technology,Machines,4,0.3,1642.3,259.59
+CA-2017-000545,01/07/2014,05/07/2014,First Class,Consumer,South,Office Supplies,Binders,5,0.2,1301.01,434.89
+CA-2017-000546,02/07/2014,06/07/2014,Second Class,Corporate,Central,Furniture,Tables,1,0.0,843.75,-81.88
+CA-2017-000547,02/07/2014,06/07/2014,First Class,Corporate,East,Office Supplies,Paper,4,0.2,921.48,477.83
+CA-2017-000548,02/07/2014,06/07/2014,Second Class,Home Office,East,Furniture,Chairs,12,0.2,520.73,117.02
+CA-2017-000549,03/07/2014,07/07/2014,Standard Class,Consumer,West,Technology,Machines,12,0.3,1506.71,462.0
+CA-2017-000550,03/07/2014,07/07/2014,First Class,Home Office,Central,Furniture,Chairs,11,0.3,1030.62,273.77
+CA-2017-000551,03/07/2014,07/07/2014,First Class,Corporate,West,Furniture,Bookcases,8,0.2,648.5,11.11
+CA-2017-000552,04/07/2014,08/07/2014,Second Class,Consumer,East,Furniture,Tables,10,0.1,1196.14,-68.19
+CA-2017-000553,04/07/2014,08/07/2014,First Class,Consumer,East,Furniture,Bookcases,7,0.3,1991.51,12.61
+CA-2017-000554,04/07/2014,08/07/2014,Second Class,Corporate,South,Furniture,Furnishings,9,0.4,876.17,-134.89
+CA-2017-000555,05/07/2014,09/07/2014,Second Class,Corporate,Central,Office Supplies,Paper,5,0.4,1842.18,-99.29
+CA-2017-000556,05/07/2014,09/07/2014,Second Class,Corporate,East,Furniture,Furnishings,13,0.0,696.58,-126.74
+CA-2017-000557,05/07/2014,09/07/2014,Second Class,Corporate,South,Furniture,Chairs,10,0.2,118.92,96.06
+CA-2017-000558,06/07/2014,10/07/2014,Standard Class,Corporate,Central,Technology,Phones,4,0.1,416.44,356.9
+CA-2017-000559,06/07/2014,10/07/2014,Second Class,Consumer,West,Furniture,Chairs,8,0.0,843.2,-101.03
+CA-2017-000560,06/07/2014,10/07/2014,Same Day,Corporate,Central,Technology,Machines,9,0.2,447.07,-108.78
+CA-2017-000561,07/07/2014,11/07/2014,First Class,Consumer,Central,Office Supplies,Paper,13,0.3,10.45,250.4
+CA-2017-000562,07/07/2014,11/07/2014,Same Day,Consumer,East,Furniture,Chairs,7,0.4,1830.85,-61.97
+CA-2017-000563,07/07/2014,11/07/2014,Standard Class,Corporate,East,Technology,Phones,7,0.5,1689.32,-131.67
+CA-2017-000564,08/07/2014,12/07/2014,Same Day,Corporate,Central,Technology,Accessories,5,0.1,1487.16,-83.21
+CA-2017-000565,08/07/2014,12/07/2014,First Class,Consumer,East,Office Supplies,Binders,4,0.5,343.95,446.61
+CA-2017-000566,08/07/2014,12/07/2014,Same Day,Corporate,East,Furniture,Furnishings,10,0.4,249.52,375.03
+CA-2017-000567,09/07/2014,13/07/2014,Standard Class,Corporate,East,Furniture,Tables,1,0.5,144.53,47.85
+CA-2017-000568,09/07/2014,13/07/2014,Second Class,Corporate,South,Technology,Accessories,10,0.3,1450.82,259.07
+CA-2017-000569,09/07/2014,13/07/2014,Same Day,Home Office,South,Furniture,Tables,10,0.2,1858.33,176.09
+CA-2017-000570,10/07/2014,14/07/2014,Standard Class,Consumer,Central,Technology,Copiers,7,0.3,866.77,273.99
+CA-2017-000571,10/07/2014,14/07/2014,Standard Class,Home Office,East,Furniture,Tables,1,0.5,247.09,277.87
+CA-2017-000572,10/07/2014,14/07/2014,First Class,Corporate,South,Technology,Copiers,1,0.3,1029.66,240.11
+CA-2017-000573,11/07/2014,15/07/2014,First Class,Home Office,Central,Furniture,Tables,5,0.4,704.18,-13.73
+CA-2017-000574,11/07/2014,15/07/2014,Same Day,Corporate,East,Office Supplies,Storage,13,0.1,755.9,-172.7
+CA-2017-000575,11/07/2014,15/07/2014,Second Class,Home Office,West,Furniture,Chairs,9,0.3,1246.45,118.9
+CA-2017-000576,12/07/2014,16/07/2014,Standard Class,Corporate,East,Furniture,Bookcases,6,0.4,1440.25,423.68
+CA-2017-000577,12/07/2014,16/07/2014,Same Day,Home Office,East,Office Supplies,Binders,3,0.1,230.1,198.65
+CA-2017-000578,12/07/2014,16/07/2014,Standard Class,Home Office,South,Furniture,Furnishings,13,0.2,80.82,382.67
+CA-2017-000579,13/07/2014,17/07/2014,Standard Class,Home Office,Central,Office Supplies,Storage,3,0.5,1988.72,494.14
+CA-2017-000580,13/07/2014,17/07/2014,Second Class,Consumer,Central,Furniture,Tables,7,0.2,473.13,-85.47
+CA-2017-000581,13/07/2014,17/07/2014,Second Class,Home Office,South,Technology,Phones,6,0.0,117.12,284.24
+CA-2017-000582,14/07/2014,18/07/2014,Same Day,Consumer,East,Technology,Phones,9,0.4,387.85,272.01
+CA-2017-000583,14/07/2014,18/07/2014,Second Class,Corporate,West,Furniture,Bookcases,6,0.1,87.53,485.97
+CA-2017-000584,14/07/2014,18/07/2014,Second Class,Home Office,East,Furniture,Furnishings,5,0.3,789.7,489.92
+CA-2017-000585,15/07/2014,19/07/2014,Same Day,Corporate,East,Furniture,Bookcases,10,0.2,1606.78,280.68
+CA-2017-000586,15/07/2014,19/07/2014,Second Class,Corporate,West,Technology,Copiers,7,0.1,689.08,-29.47
+CA-2017-000587,15/07/2014,19/07/2014,First Class,Home Office,South,Furniture,Furnishings,1,0.4,893.92,358.99
+CA-2017-000588,16/07/2014,20/07/2014,Standard Class,Consumer,Central,Technology,Phones,12,0.0,1354.42,-125.08
+CA-2017-000589,16/07/2014,20/07/2014,Standard Class,Home Office,South,Office Supplies,Storage,7,0.2,1022.7,346.49
+CA-2017-000590,16/07/2014,20/07/2014,Standard Class,Corporate,South,Technology,Machines,3,0.5,1724.28,437.14
+CA-2017-000591,17/07/2014,21/07/2014,Standard Class,Corporate,East,Technology,Copiers,9,0.1,1733.41,67.98
+CA-2017-000592,17/07/2014,21/07/2014,Same Day,Home Office,Central,Office Supplies,Storage,6,0.5,29.72,241.44
+CA-2017-000593,17/07/2014,21/07/2014,Standard Class,Consumer,Central,Technology,Accessories,9,0.1,1558.31,101.1
+CA-2017-000594,18/07/2014,22/07/2014,Standard Class,Consumer,South,Furniture,Tables,13,0.1,926.86,106.44
+CA-2017-000595,18/07/2014,22/07/2014,Standard Class,Corporate,West,Furniture,Bookcases,5,0.4,1977.79,17.26
+CA-2017-000596,18/07/2014,22/07/2014,Standard Class,Corporate,South,Technology,Machines,7,0.4,971.63,333.49
+CA-2017-000597,19/07/2014,23/07/2014,First Class,Consumer,West,Furniture,Furnishings,13,0.4,1973.92,455.32
+CA-2017-000598,19/07/2014,23/07/2014,Standard Class,Home Office,Central,Technology,Accessories,4,0.3,1511.59,458.53
+CA-2017-000599,19/07/2014,23/07/2014,First Class,Corporate,South,Furniture,Tables,7,0.1,504.72,-77.65
+CA-2017-000600,20/07/2014,24/07/2014,Same Day,Consumer,East,Furniture,Chairs,13,0.2,1081.41,412.32
+CA-2017-000601,20/07/2014,24/07/2014,Second Class,Corporate,South,Technology,Copiers,1,0.5,1984.35,316.2
+CA-2017-000602,20/07/2014,24/07/2014,Standard Class,Home Office,Central,Furniture,Chairs,7,0.4,1716.49,-23.01
+CA-2017-000603,21/07/2014,25/07/2014,Second Class,Consumer,East,Technology,Accessories,8,0.4,203.76,-152.9
+CA-2017-000604,21/07/2014,25/07/2014,Second Class,Corporate,East,Furniture,Furnishings,5,0.5,1415.68,-12.4
+CA-2017-000605,21/07/2014,25/07/2014,Same Day,Home Office,West,Furniture,Bookcases,2,0.5,697.7,438.55
+CA-2017-000606,22/07/2014,26/07/2014,Second Class,Corporate,East,Office Supplies,Envelopes,5,0.1,23.89,243.23
+CA-2017-000607,22/07/2014,26/07/2014,First Class,Home Office,East,Office Supplies,Storage,6,0.4,812.93,304.74
+CA-2017-000608,22/07/2014,26/07/2014,Second Class,Home Office,South,Technology,Machines,12,0.5,477.16,-19.99
+CA-2017-000609,23/07/2014,27/07/2014,Second Class,Consumer,Central,Office Supplies,Envelopes,2,0.3,1639.55,303.57
+CA-2017-000610,23/07/2014,27/07/2014,Second Class,Home Office,West,Technology,Machines,6,0.3,681.29,-180.31
+CA-2017-000611,23/07/2014,27/07/2014,Standard Class,Corporate,South,Office Supplies,Binders,6,0.4,1656.77,62.72
+CA-2017-000612,24/07/2014,28/07/2014,Standard Class,Home Office,East,Furniture,Tables,1,0.5,11.19,238.73
+CA-2017-000613,24/07/2014,28/07/2014,First Class,Home Office,East,Technology,Machines,1,0.1,622.56,-97.73
+CA-2017-000614,24/07/2014,28/07/2014,First Class,Consumer,West,Technology,Phones,11,0.1,489.92,376.1
+CA-2017-000615,25/07/2014,29/07/2014,Standard Class,Home Office,Central,Furniture,Bookcases,10,0.1,474.8,-35.48
+CA-2017-000616,25/07/2014,29/07/2014,First Class,Home Office,West,Technology,Accessories,3,0.0,145.69,256.6
+CA-2017-000617,25/07/2014,29/07/2014,Standard Class,Corporate,South,Technology,Phones,10,0.4,382.38,83.64
+CA-2017-000618,26/07/2014,30/07/2014,Same Day,Consumer,West,Office Supplies,Paper,10,0.1,1115.54,217.23
+CA-2017-000619,26/07/2014,30/07/2014,Second Class,Consumer,East,Technology,Accessories,12,0.3,589.81,-124.78
+CA-2017-000620,26/07/2014,30/07/2014,Second Class,Consumer,South,Furniture,Chairs,3,0.5,840.62,-188.16
+CA-2017-000621,27/07/2014,31/07/2014,First Class,Home Office,East,Office Supplies,Binders,4,0.2,759.97,436.7
+CA-2017-000622,27/07/2014,31/07/2014,Standard Class,Consumer,Central,Office Supplies,Binders,2,0.2,1753.05,-11.26
+CA-2017-000623,27/07/2014,31/07/2014,Standard Class,Home Office,East,Furniture,Furnishings,9,0.1,1811.55,373.77
+CA-2017-000624,28/07/2014,01/08/2014,First Class,Home Office,East,Furniture,Chairs,10,0.2,990.98,499.55
+CA-2017-000625,28/07/2014,01/08/2014,Standard Class,Corporate,West,Office Supplies,Binders,12,0.2,667.01,-52.0
+CA-2017-000626,28/07/2014,01/08/2014,Same Day,Corporate,East,Technology,Phones,11,0.0,222.53,-14.38
+CA-2017-000627,29/07/2014,02/08/2014,Second Class,Corporate,South,Office Supplies,Binders,7,0.3,1907.27,264.0
+CA-2017-000628,29/07/2014,02/08/2014,First Class,Corporate,South,Furniture,Bookcases,7,0.3,129.85,475.81
+CA-2017-000629,29/07/2014,02/08/2014,First Class,Corporate,Central,Office Supplies,Envelopes,6,0.0,602.32,441.07
+CA-2017-000630,30/07/2014,03/08/2014,Standard Class,Home Office,South,Furniture,Tables,3,0.0,603.15,152.01
+CA-2017-000631,30/07/2014,03/08/2014,First Class,Home Office,West,Office Supplies,Binders,6,0.2,647.6,356.58
+CA-2017-000632,30/07/2014,03/08/2014,Same Day,Consumer,Central,Technology,Machines,12,0.4,336.93,-104.98
+CA-2017-000633,31/07/2014,04/08/2014,Standard Class,Home Office,South,Office Supplies,Storage,8,0.5,1568.49,484.21
+CA-2017-000634,31/07/2014,04/08/2014,Standard Class,Home Office,West,Office Supplies,Storage,8,0.5,253.77,475.05
+CA-2017-000635,31/07/2014,04/08/2014,Standard Class,Corporate,South,Furniture,Tables,11,0.2,1273.46,-85.39
+CA-2017-000636,01/08/2014,05/08/2014,Standard Class,Home Office,South,Furniture,Chairs,13,0.5,256.45,9.6
+CA-2017-000637,01/08/2014,05/08/2014,Same Day,Corporate,East,Furniture,Furnishings,9,0.0,150.37,-129.89
+CA-2017-000638,01/08/2014,05/08/2014,Standard Class,Consumer,South,Office Supplies,Envelopes,1,0.3,1819.76,-9.8
+CA-2017-000639,02/08/2014,06/08/2014,First Class,Consumer,South,Technology,Machines,1,0.5,388.36,371.17
+CA-2017-000640,02/08/2014,06/08/2014,Same Day,Home Office,West,Furniture,Tables,3,0.2,1644.29,64.82
+CA-2017-000641,02/08/2014,06/08/2014,Second Class,Consumer,West,Furniture,Tables,3,0.4,1093.82,-138.12
+CA-2017-000642,03/08/2014,07/08/2014,Second Class,Home Office,East,Office Supplies,Paper,10,0.2,164.93,39.56
+CA-2017-000643,03/08/2014,07/08/2014,First Class,Consumer,South,Furniture,Furnishings,8,0.1,1911.34,486.97
+CA-2017-000644,03/08/2014,07/08/2014,First Class,Corporate,East,Technology,Machines,10,0.2,501.45,240.78
+CA-2017-000645,04/08/2014,08/08/2014,Same Day,Corporate,South,Technology,Phones,1,0.0,1720.69,91.31
+CA-2017-000646,04/08/2014,08/08/2014,Second Class,Corporate,Central,Furniture,Furnishings,13,0.3,345.93,-83.42
+CA-2017-000647,04/08/2014,08/08/2014,Second Class,Corporate,Central,Furniture,Bookcases,2,0.3,1709.35,490.32
+CA-2017-000648,05/08/2014,09/08/2014,Second Class,Home Office,East,Office Supplies,Storage,2,0.5,36.33,374.59
+CA-2017-000649,05/08/2014,09/08/2014,Second Class,Consumer,East,Technology,Phones,3,0.0,1028.44,-2.97
+CA-2017-000650,05/08/2014,09/08/2014,Second Class,Home Office,East,Technology,Phones,13,0.1,1541.19,-150.95
+CA-2017-000651,06/08/2014,10/08/2014,Standard Class,Corporate,West,Furniture,Chairs,6,0.0,1870.24,-160.36
+CA-2017-000652,06/08/2014,10/08/2014,First Class,Home Office,West,Office Supplies,Paper,1,0.2,1819.31,-115.74
+CA-2017-000653,06/08/2014,10/08/2014,Standard Class,Consumer,West,Technology,Phones,2,0.0,1641.05,206.54
+CA-2017-000654,07/08/2014,11/08/2014,Second Class,Home Office,East,Technology,Machines,13,0.0,1777.5,450.13
+CA-2017-000655,07/08/2014,11/08/2014,Same Day,Consumer,South,Office Supplies,Binders,13,0.1,406.45,147.72
+CA-2017-000656,07/08/2014,11/08/2014,Same Day,Home Office,Central,Office Supplies,Storage,1,0.2,575.53,390.06
+CA-2017-000657,08/08/2014,12/08/2014,Second Class,Consumer,East,Technology,Copiers,5,0.4,585.05,112.12
+CA-2017-000658,08/08/2014,12/08/2014,Second Class,Consumer,West,Technology,Accessories,13,0.4,760.34,296.01
+CA-2017-000659,08/08/2014,12/08/2014,Same Day,Corporate,West,Office Supplies,Envelopes,13,0.3,792.71,312.31
+CA-2017-000660,09/08/2014,13/08/2014,Standard Class,Consumer,East,Technology,Copiers,7,0.5,1093.67,-78.23
+CA-2017-000661,09/08/2014,13/08/2014,Standard Class,Corporate,East,Furniture,Bookcases,8,0.0,328.16,52.85
+CA-2017-000662,09/08/2014,13/08/2014,Second Class,Corporate,West,Furniture,Furnishings,10,0.3,1385.58,246.11
+CA-2017-000663,10/08/2014,14/08/2014,Standard Class,Corporate,South,Office Supplies,Storage,1,0.1,343.46,-150.51
+CA-2017-000664,10/08/2014,14/08/2014,Same Day,Home Office,West,Office Supplies,Binders,7,0.4,627.51,53.08
+CA-2017-000665,10/08/2014,14/08/2014,Standard Class,Home Office,West,Office Supplies,Binders,13,0.0,1011.66,174.36
+CA-2017-000666,11/08/2014,15/08/2014,Second Class,Home Office,East,Furniture,Bookcases,5,0.1,1594.92,497.36
+CA-2017-000667,11/08/2014,15/08/2014,Same Day,Home Office,South,Technology,Phones,10,0.5,1481.54,132.17
+CA-2017-000668,11/08/2014,15/08/2014,Standard Class,Consumer,West,Furniture,Tables,1,0.1,1294.61,371.24
+CA-2017-000669,12/08/2014,16/08/2014,First Class,Consumer,West,Technology,Copiers,3,0.0,319.99,102.45
+CA-2017-000670,12/08/2014,16/08/2014,Same Day,Home Office,Central,Furniture,Tables,7,0.5,1098.62,357.47
+CA-2017-000671,12/08/2014,16/08/2014,Same Day,Consumer,East,Technology,Copiers,10,0.1,184.02,216.79
+CA-2017-000672,13/08/2014,17/08/2014,First Class,Consumer,Central,Furniture,Chairs,1,0.5,760.95,420.62
+CA-2017-000673,13/08/2014,17/08/2014,First Class,Corporate,Central,Office Supplies,Paper,7,0.0,832.9,87.66
+CA-2017-000674,13/08/2014,17/08/2014,Same Day,Corporate,West,Furniture,Chairs,5,0.0,89.22,223.01
+CA-2017-000675,14/08/2014,18/08/2014,First Class,Corporate,East,Technology,Copiers,1,0.5,555.24,241.01
+CA-2017-000676,14/08/2014,18/08/2014,Second Class,Corporate,South,Furniture,Bookcases,1,0.2,1911.74,92.17
+CA-2017-000677,14/08/2014,18/08/2014,Second Class,Consumer,West,Furniture,Bookcases,1,0.3,1907.73,-98.98
+CA-2017-000678,15/08/2014,19/08/2014,Second Class,Home Office,South,Furniture,Tables,11,0.1,711.13,-134.51
+CA-2017-000679,15/08/2014,19/08/2014,Same Day,Consumer,South,Office Supplies,Binders,9,0.1,95.77,-188.33
+CA-2017-000680,15/08/2014,19/08/2014,First Class,Consumer,East,Furniture,Chairs,11,0.2,366.4,411.47
+CA-2017-000681,16/08/2014,20/08/2014,First Class,Consumer,Central,Office Supplies,Paper,13,0.2,790.51,-34.47
+CA-2017-000682,16/08/2014,20/08/2014,Standard Class,Corporate,East,Office Supplies,Storage,3,0.2,1896.08,-51.95
+CA-2017-000683,16/08/2014,20/08/2014,Standard Class,Corporate,South,Furniture,Furnishings,13,0.4,290.99,315.22
+CA-2017-000684,17/08/2014,21/08/2014,First Class,Corporate,West,Furniture,Tables,5,0.4,1529.4,24.01
+CA-2017-000685,17/08/2014,21/08/2014,First Class,Home Office,South,Furniture,Furnishings,11,0.5,226.28,154.23
+CA-2017-000686,17/08/2014,21/08/2014,First Class,Consumer,West,Technology,Machines,10,0.4,1962.7,-86.24
+CA-2017-000687,18/08/2014,22/08/2014,Same Day,Home Office,West,Furniture,Chairs,12,0.0,769.42,471.82
+CA-2017-000688,18/08/2014,22/08/2014,First Class,Corporate,East,Office Supplies,Storage,9,0.5,1552.72,396.11
+CA-2017-000689,18/08/2014,22/08/2014,Standard Class,Home Office,South,Furniture,Tables,6,0.1,691.76,404.65
+CA-2017-000690,19/08/2014,23/08/2014,Same Day,Consumer,Central,Technology,Phones,12,0.3,1259.06,84.74
+CA-2017-000691,19/08/2014,23/08/2014,First Class,Consumer,South,Furniture,Tables,9,0.0,392.11,333.65
+CA-2017-000692,19/08/2014,23/08/2014,Standard Class,Corporate,South,Technology,Accessories,8,0.1,300.58,-99.29
+CA-2017-000693,20/08/2014,24/08/2014,Same Day,Corporate,Central,Technology,Machines,8,0.1,1876.75,-193.97
+CA-2017-000694,20/08/2014,24/08/2014,First Class,Home Office,East,Furniture,Tables,1,0.5,1836.12,-186.02
+CA-2017-000695,20/08/2014,24/08/2014,First Class,Corporate,South,Office Supplies,Storage,13,0.2,1776.06,210.62
+CA-2017-000696,21/08/2014,25/08/2014,First Class,Corporate,South,Technology,Phones,9,0.2,1254.61,118.78
+CA-2017-000697,21/08/2014,25/08/2014,Same Day,Consumer,West,Furniture,Bookcases,6,0.0,1618.45,162.61
+CA-2017-000698,21/08/2014,25/08/2014,Standard Class,Corporate,South,Furniture,Chairs,9,0.2,147.38,-194.78
+CA-2017-000699,22/08/2014,26/08/2014,Standard Class,Corporate,Central,Office Supplies,Storage,3,0.1,676.23,95.88
+CA-2017-000700,22/08/2014,26/08/2014,Second Class,Consumer,West,Technology,Copiers,12,0.2,634.27,302.65
+CA-2017-000701,22/08/2014,26/08/2014,First Class,Consumer,East,Technology,Copiers,3,0.4,1274.93,109.89
+CA-2017-000702,23/08/2014,27/08/2014,Second Class,Home Office,West,Furniture,Tables,6,0.2,718.36,312.55
+CA-2017-000703,23/08/2014,27/08/2014,Second Class,Corporate,Central,Furniture,Bookcases,9,0.1,305.53,-36.89
+CA-2017-000704,23/08/2014,27/08/2014,Standard Class,Consumer,Central,Office Supplies,Storage,7,0.5,1196.97,369.2
+CA-2017-000705,24/08/2014,28/08/2014,Same Day,Home Office,West,Office Supplies,Binders,13,0.0,1630.62,211.9
+CA-2017-000706,24/08/2014,28/08/2014,Same Day,Home Office,East,Technology,Accessories,3,0.3,770.43,-52.47
+CA-2017-000707,24/08/2014,28/08/2014,Standard Class,Corporate,West,Technology,Machines,3,0.2,273.21,-34.3
+CA-2017-000708,25/08/2014,29/08/2014,Same Day,Corporate,East,Furniture,Tables,2,0.1,401.41,239.62
+CA-2017-000709,25/08/2014,29/08/2014,Second Class,Home Office,West,Technology,Copiers,9,0.3,482.59,380.96
+CA-2017-000710,25/08/2014,29/08/2014,First Class,Consumer,Central,Office Supplies,Storage,13,0.3,606.8,90.94
+CA-2017-000711,26/08/2014,30/08/2014,Standard Class,Home Office,South,Office Supplies,Storage,3,0.4,1289.16,-19.19
+CA-2017-000712,26/08/2014,30/08/2014,First Class,Corporate,South,Furniture,Tables,11,0.3,1205.88,406.91
+CA-2017-000713,26/08/2014,30/08/2014,Same Day,Consumer,East,Office Supplies,Storage,5,0.5,1395.2,268.49
+CA-2017-000714,27/08/2014,31/08/2014,First Class,Consumer,East,Office Supplies,Paper,9,0.1,731.38,113.66
+CA-2017-000715,27/08/2014,31/08/2014,Same Day,Home Office,East,Office Supplies,Storage,8,0.1,1649.76,141.53
+CA-2017-000716,27/08/2014,31/08/2014,Same Day,Corporate,Central,Office Supplies,Binders,2,0.2,416.13,-57.02
+CA-2017-000717,28/08/2014,01/09/2014,Second Class,Home Office,West,Furniture,Tables,3,0.2,943.39,238.76
+CA-2017-000718,28/08/2014,01/09/2014,Same Day,Home Office,Central,Furniture,Bookcases,2,0.2,1603.87,51.12
+CA-2017-000719,28/08/2014,01/09/2014,Second Class,Home Office,South,Technology,Copiers,8,0.5,368.52,496.95
+CA-2017-000720,29/08/2014,02/09/2014,Second Class,Consumer,East,Office Supplies,Storage,6,0.3,228.63,136.13
+CA-2017-000721,29/08/2014,02/09/2014,Second Class,Consumer,West,Technology,Copiers,6,0.3,1768.53,140.12
+CA-2017-000722,29/08/2014,02/09/2014,Standard Class,Corporate,South,Furniture,Furnishings,12,0.4,692.43,196.1
+CA-2017-000723,30/08/2014,03/09/2014,Standard Class,Corporate,South,Furniture,Chairs,9,0.5,1370.9,441.73
+CA-2017-000724,30/08/2014,03/09/2014,Same Day,Home Office,South,Furniture,Tables,8,0.2,60.44,360.57
+CA-2017-000725,30/08/2014,03/09/2014,Second Class,Home Office,Central,Furniture,Bookcases,4,0.0,1383.19,115.79
+CA-2017-000726,31/08/2014,04/09/2014,Standard Class,Home Office,East,Furniture,Chairs,12,0.4,639.04,303.09
+CA-2017-000727,31/08/2014,04/09/2014,Second Class,Corporate,South,Furniture,Bookcases,4,0.0,120.92,210.36
+CA-2017-000728,31/08/2014,04/09/2014,First Class,Consumer,East,Furniture,Furnishings,9,0.3,1223.53,144.66
+CA-2017-000729,01/09/2014,05/09/2014,First Class,Consumer,Central,Office Supplies,Paper,1,0.4,489.2,-65.38
+CA-2017-000730,01/09/2014,05/09/2014,First Class,Home Office,South,Technology,Machines,13,0.4,779.75,124.76
+CA-2017-000731,01/09/2014,05/09/2014,Same Day,Home Office,Central,Furniture,Bookcases,2,0.1,170.36,-27.93
+CA-2017-000732,02/09/2014,06/09/2014,Second Class,Home Office,Central,Office Supplies,Envelopes,2,0.3,302.85,440.39
+CA-2017-000733,02/09/2014,06/09/2014,First Class,Home Office,East,Office Supplies,Storage,13,0.3,602.97,34.78
+CA-2017-000734,02/09/2014,06/09/2014,Standard Class,Corporate,South,Technology,Machines,13,0.5,188.62,466.58
+CA-2017-000735,03/09/2014,07/09/2014,First Class,Consumer,Central,Furniture,Furnishings,6,0.4,1822.54,173.14
+CA-2017-000736,03/09/2014,07/09/2014,First Class,Home Office,South,Technology,Phones,4,0.3,22.03,242.08
+CA-2017-000737,03/09/2014,07/09/2014,First Class,Corporate,East,Furniture,Furnishings,13,0.4,972.88,180.06
+CA-2017-000738,04/09/2014,08/09/2014,Same Day,Home Office,Central,Office Supplies,Binders,11,0.5,255.26,-109.43
+CA-2017-000739,04/09/2014,08/09/2014,Standard Class,Home Office,East,Office Supplies,Paper,10,0.5,622.28,63.07
+CA-2017-000740,04/09/2014,08/09/2014,Second Class,Consumer,South,Office Supplies,Binders,13,0.1,1852.86,-130.6
+CA-2017-000741,05/09/2014,09/09/2014,Standard Class,Home Office,South,Office Supplies,Binders,3,0.4,331.77,236.07
+CA-2017-000742,05/09/2014,09/09/2014,Second Class,Consumer,East,Technology,Accessories,3,0.3,1932.01,112.81
+CA-2017-000743,05/09/2014,09/09/2014,Same Day,Consumer,West,Furniture,Chairs,3,0.3,419.53,344.59
+CA-2017-000744,06/09/2014,10/09/2014,Same Day,Consumer,Central,Furniture,Furnishings,6,0.4,1485.72,-45.67
+CA-2017-000745,06/09/2014,10/09/2014,Same Day,Corporate,South,Technology,Phones,8,0.4,1097.89,-84.8
+CA-2017-000746,06/09/2014,10/09/2014,Same Day,Corporate,South,Furniture,Tables,11,0.4,1770.11,84.43
+CA-2017-000747,07/09/2014,11/09/2014,Second Class,Consumer,Central,Office Supplies,Envelopes,7,0.2,1112.45,448.61
+CA-2017-000748,07/09/2014,11/09/2014,First Class,Home Office,East,Furniture,Tables,4,0.3,1073.77,297.3
+CA-2017-000749,07/09/2014,11/09/2014,Second Class,Consumer,East,Office Supplies,Paper,11,0.5,398.96,93.25
+CA-2017-000750,08/09/2014,12/09/2014,Standard Class,Home Office,East,Technology,Machines,12,0.3,340.8,162.09
+CA-2017-000751,08/09/2014,12/09/2014,Same Day,Consumer,West,Furniture,Bookcases,4,0.2,1833.81,-141.05
+CA-2017-000752,08/09/2014,12/09/2014,Same Day,Home Office,West,Technology,Accessories,11,0.4,662.4,489.2
+CA-2017-000753,09/09/2014,13/09/2014,Standard Class,Corporate,South,Furniture,Tables,10,0.1,750.44,266.49
+CA-2017-000754,09/09/2014,13/09/2014,Second Class,Home Office,East,Office Supplies,Paper,11,0.4,1522.05,-0.22
+CA-2017-000755,09/09/2014,13/09/2014,First Class,Consumer,Central,Technology,Machines,11,0.4,684.26,210.07
+CA-2017-000756,10/09/2014,14/09/2014,First Class,Corporate,South,Furniture,Bookcases,11,0.2,1904.6,-123.36
+CA-2017-000757,10/09/2014,14/09/2014,Standard Class,Home Office,Central,Office Supplies,Binders,2,0.3,1478.48,476.09
+CA-2017-000758,10/09/2014,14/09/2014,First Class,Home Office,South,Technology,Phones,1,0.4,1198.88,-77.65
+CA-2017-000759,11/09/2014,15/09/2014,Second Class,Home Office,West,Technology,Accessories,9,0.3,1762.98,253.62
+CA-2017-000760,11/09/2014,15/09/2014,Second Class,Home Office,South,Furniture,Furnishings,12,0.0,108.72,-28.18
+CA-2017-000761,11/09/2014,15/09/2014,Standard Class,Home Office,West,Furniture,Furnishings,12,0.5,521.55,302.29
+CA-2017-000762,12/09/2014,16/09/2014,Second Class,Corporate,South,Furniture,Bookcases,2,0.3,935.42,343.77
+CA-2017-000763,12/09/2014,16/09/2014,Same Day,Corporate,East,Office Supplies,Storage,13,0.1,461.69,271.39
+CA-2017-000764,12/09/2014,16/09/2014,Standard Class,Corporate,Central,Furniture,Bookcases,8,0.5,1490.37,230.15
+CA-2017-000765,13/09/2014,17/09/2014,Second Class,Corporate,East,Technology,Accessories,9,0.1,1839.22,424.73
+CA-2017-000766,13/09/2014,17/09/2014,Standard Class,Consumer,South,Technology,Copiers,4,0.4,853.3,-144.96
+CA-2017-000767,13/09/2014,17/09/2014,First Class,Corporate,South,Furniture,Chairs,8,0.5,690.84,31.64
+CA-2017-000768,14/09/2014,18/09/2014,Second Class,Home Office,South,Furniture,Tables,9,0.3,1923.49,-26.2
+CA-2017-000769,14/09/2014,18/09/2014,Same Day,Home Office,West,Technology,Phones,10,0.5,895.26,491.61
+CA-2017-000770,14/09/2014,18/09/2014,Second Class,Corporate,Central,Office Supplies,Binders,10,0.4,983.21,72.57
+CA-2017-000771,15/09/2014,19/09/2014,Standard Class,Home Office,Central,Furniture,Tables,5,0.2,709.78,312.83
+CA-2017-000772,15/09/2014,19/09/2014,Standard Class,Corporate,South,Furniture,Chairs,13,0.1,1820.0,279.31
+CA-2017-000773,15/09/2014,19/09/2014,Second Class,Home Office,South,Technology,Copiers,7,0.4,1142.22,-51.54
+CA-2017-000774,16/09/2014,20/09/2014,Same Day,Consumer,West,Furniture,Chairs,10,0.2,1526.73,-32.7
+CA-2017-000775,16/09/2014,20/09/2014,Same Day,Consumer,East,Office Supplies,Envelopes,4,0.5,1625.5,-3.1
+CA-2017-000776,16/09/2014,20/09/2014,Same Day,Corporate,East,Technology,Copiers,1,0.5,690.28,87.79
+CA-2017-000777,17/09/2014,21/09/2014,Standard Class,Corporate,Central,Furniture,Furnishings,3,0.4,873.05,-35.97
+CA-2017-000778,17/09/2014,21/09/2014,Second Class,Corporate,West,Technology,Machines,5,0.3,1698.46,-186.24
+CA-2017-000779,17/09/2014,21/09/2014,First Class,Home Office,South,Furniture,Chairs,3,0.5,732.88,415.58
+CA-2017-000780,18/09/2014,22/09/2014,Standard Class,Corporate,Central,Furniture,Tables,12,0.3,1589.93,475.93
+CA-2017-000781,18/09/2014,22/09/2014,Same Day,Consumer,West,Furniture,Tables,13,0.3,1882.57,39.1
+CA-2017-000782,18/09/2014,22/09/2014,Second Class,Home Office,East,Office Supplies,Binders,11,0.3,1250.19,36.95
+CA-2017-000783,19/09/2014,23/09/2014,Same Day,Corporate,West,Office Supplies,Storage,7,0.0,1485.84,-195.04
+CA-2017-000784,19/09/2014,23/09/2014,First Class,Home Office,East,Technology,Machines,12,0.2,1612.14,276.18
+CA-2017-000785,19/09/2014,23/09/2014,Same Day,Home Office,West,Furniture,Furnishings,9,0.2,1691.63,377.81
+CA-2017-000786,20/09/2014,24/09/2014,Same Day,Corporate,Central,Furniture,Chairs,12,0.5,796.16,-97.37
+CA-2017-000787,20/09/2014,24/09/2014,First Class,Home Office,East,Office Supplies,Binders,6,0.5,112.01,-88.23
+CA-2017-000788,20/09/2014,24/09/2014,Second Class,Consumer,Central,Furniture,Tables,13,0.3,809.73,353.06
+CA-2017-000789,21/09/2014,25/09/2014,Standard Class,Consumer,Central,Office Supplies,Binders,10,0.0,1350.77,231.4
+CA-2017-000790,21/09/2014,25/09/2014,Second Class,Home Office,East,Furniture,Bookcases,1,0.3,906.2,-168.6
+CA-2017-000791,21/09/2014,25/09/2014,First Class,Corporate,East,Technology,Phones,7,0.0,1500.44,235.78
+CA-2017-000792,22/09/2014,26/09/2014,Same Day,Home Office,South,Furniture,Tables,3,0.3,720.4,16.24
+CA-2017-000793,22/09/2014,26/09/2014,Second Class,Consumer,South,Furniture,Furnishings,5,0.1,1273.14,58.11
+CA-2017-000794,22/09/2014,26/09/2014,Standard Class,Home Office,South,Office Supplies,Paper,10,0.1,380.98,338.81
+CA-2017-000795,23/09/2014,27/09/2014,First Class,Home Office,Central,Furniture,Tables,4,0.4,1501.25,367.65
+CA-2017-000796,23/09/2014,27/09/2014,Second Class,Consumer,Central,Furniture,Furnishings,10,0.3,1095.93,80.25
+CA-2017-000797,23/09/2014,27/09/2014,Standard Class,Home Office,South,Office Supplies,Paper,5,0.5,416.09,463.01
+CA-2017-000798,24/09/2014,28/09/2014,First Class,Home Office,Central,Technology,Accessories,5,0.2,590.9,84.52
+CA-2017-000799,24/09/2014,28/09/2014,Standard Class,Corporate,Central,Technology,Phones,6,0.4,1499.73,340.29
+CA-2017-000800,24/09/2014,28/09/2014,First Class,Corporate,East,Office Supplies,Binders,10,0.5,970.38,138.71
+CA-2017-000801,25/09/2014,29/09/2014,Same Day,Consumer,East,Office Supplies,Envelopes,12,0.1,439.9,428.27
+CA-2017-000802,25/09/2014,29/09/2014,Second Class,Consumer,Central,Office Supplies,Binders,10,0.3,1934.87,435.43
+CA-2017-000803,25/09/2014,29/09/2014,Standard Class,Consumer,South,Office Supplies,Binders,13,0.4,1433.1,-138.81
+CA-2017-000804,26/09/2014,30/09/2014,First Class,Corporate,West,Office Supplies,Paper,13,0.3,1914.7,455.55
+CA-2017-000805,26/09/2014,30/09/2014,Standard Class,Consumer,South,Technology,Machines,11,0.1,859.94,377.87
+CA-2017-000806,26/09/2014,30/09/2014,Standard Class,Consumer,West,Technology,Phones,6,0.4,955.45,353.92
+CA-2017-000807,27/09/2014,01/10/2014,Second Class,Consumer,South,Office Supplies,Storage,8,0.1,1796.93,-59.36
+CA-2017-000808,27/09/2014,01/10/2014,Same Day,Corporate,East,Furniture,Chairs,8,0.0,1054.85,363.58
+CA-2017-000809,27/09/2014,01/10/2014,Standard Class,Home Office,Central,Office Supplies,Binders,11,0.1,1417.49,395.09
+CA-2017-000810,28/09/2014,02/10/2014,First Class,Consumer,Central,Furniture,Furnishings,9,0.3,511.82,2.41
+CA-2017-000811,28/09/2014,02/10/2014,First Class,Home Office,East,Office Supplies,Envelopes,8,0.2,898.99,466.58
+CA-2017-000812,28/09/2014,02/10/2014,Same Day,Consumer,West,Office Supplies,Envelopes,13,0.1,255.67,-165.1
+CA-2017-000813,29/09/2014,03/10/2014,First Class,Home Office,West,Technology,Machines,11,0.5,419.9,-95.06
+CA-2017-000814,29/09/2014,03/10/2014,Same Day,Corporate,West,Furniture,Tables,2,0.2,11.88,176.31
+CA-2017-000815,29/09/2014,03/10/2014,First Class,Corporate,East,Furniture,Chairs,12,0.0,88.14,203.05
+CA-2017-000816,30/09/2014,04/10/2014,Second Class,Consumer,West,Technology,Phones,10,0.4,1954.79,251.61
+CA-2017-000817,30/09/2014,04/10/2014,Standard Class,Home Office,East,Technology,Phones,12,0.4,492.28,-188.12
+CA-2017-000818,30/09/2014,04/10/2014,Second Class,Corporate,South,Technology,Machines,11,0.2,1329.99,472.26
+CA-2017-000819,01/10/2014,05/10/2014,Standard Class,Consumer,South,Technology,Copiers,1,0.4,1679.81,-168.79
+CA-2017-000820,01/10/2014,05/10/2014,Standard Class,Consumer,East,Furniture,Tables,10,0.1,1105.81,-99.86
+CA-2017-000821,01/10/2014,05/10/2014,Standard Class,Corporate,Central,Furniture,Bookcases,2,0.2,314.76,-190.19
+CA-2017-000822,02/10/2014,06/10/2014,Second Class,Corporate,South,Office Supplies,Envelopes,2,0.3,1458.95,196.8
+CA-2017-000823,02/10/2014,06/10/2014,Standard Class,Consumer,West,Office Supplies,Storage,12,0.1,1204.5,452.59
+CA-2017-000824,02/10/2014,06/10/2014,Second Class,Home Office,East,Technology,Accessories,3,0.1,1465.19,266.16
+CA-2017-000825,03/10/2014,07/10/2014,Same Day,Home Office,West,Technology,Copiers,10,0.1,1541.8,375.86
+CA-2017-000826,03/10/2014,07/10/2014,First Class,Home Office,West,Technology,Machines,7,0.3,1951.07,-190.7
+CA-2017-000827,03/10/2014,07/10/2014,First Class,Consumer,Central,Office Supplies,Paper,2,0.0,1151.39,179.41
+CA-2017-000828,04/10/2014,08/10/2014,Standard Class,Corporate,West,Office Supplies,Binders,1,0.5,689.87,121.69
+CA-2017-000829,04/10/2014,08/10/2014,Second Class,Consumer,Central,Office Supplies,Paper,6,0.4,1300.44,149.28
+CA-2017-000830,04/10/2014,08/10/2014,First Class,Corporate,South,Office Supplies,Binders,9,0.2,146.2,-149.45
+CA-2017-000831,05/10/2014,09/10/2014,Second Class,Home Office,East,Office Supplies,Storage,3,0.0,1795.82,279.1
+CA-2017-000832,05/10/2014,09/10/2014,Second Class,Home Office,West,Office Supplies,Envelopes,6,0.2,247.57,152.25
+CA-2017-000833,05/10/2014,09/10/2014,Standard Class,Corporate,East,Office Supplies,Envelopes,3,0.4,662.41,335.6
+CA-2017-000834,06/10/2014,10/10/2014,First Class,Corporate,West,Technology,Machines,13,0.3,1633.33,139.7
+CA-2017-000835,06/10/2014,10/10/2014,Standard Class,Consumer,East,Technology,Copiers,1,0.1,1198.65,-95.43
+CA-2017-000836,06/10/2014,10/10/2014,Standard Class,Home Office,West,Technology,Copiers,13,0.1,793.33,253.78
+CA-2017-000837,07/10/2014,11/10/2014,First Class,Consumer,West,Technology,Phones,12,0.3,952.14,-79.33
+CA-2017-000838,07/10/2014,11/10/2014,First Class,Consumer,West,Office Supplies,Storage,5,0.0,1710.55,410.68
+CA-2017-000839,07/10/2014,11/10/2014,Same Day,Consumer,West,Furniture,Tables,10,0.0,686.61,229.18
+CA-2017-000840,08/10/2014,12/10/2014,Same Day,Home Office,West,Office Supplies,Binders,13,0.2,1740.6,-89.96
+CA-2017-000841,08/10/2014,12/10/2014,Second Class,Consumer,West,Furniture,Bookcases,11,0.3,185.39,473.64
+CA-2017-000842,08/10/2014,12/10/2014,First Class,Consumer,West,Technology,Phones,4,0.0,1555.83,162.86
+CA-2017-000843,09/10/2014,13/10/2014,Same Day,Consumer,West,Office Supplies,Paper,7,0.3,1696.62,-148.97
+CA-2017-000844,09/10/2014,13/10/2014,Second Class,Consumer,West,Technology,Accessories,6,0.4,371.82,238.78
+CA-2017-000845,09/10/2014,13/10/2014,Second Class,Consumer,East,Office Supplies,Storage,10,0.1,866.39,-22.76
+CA-2017-000846,10/10/2014,14/10/2014,Second Class,Consumer,Central,Technology,Accessories,7,0.1,339.34,362.59
+CA-2017-000847,10/10/2014,14/10/2014,Same Day,Home Office,West,Furniture,Chairs,5,0.1,1416.14,372.48
+CA-2017-000848,10/10/2014,14/10/2014,First Class,Consumer,Central,Furniture,Tables,4,0.3,1075.34,485.26
+CA-2017-000849,11/10/2014,15/10/2014,Standard Class,Corporate,West,Furniture,Chairs,7,0.3,1274.29,151.31
+CA-2017-000850,11/10/2014,15/10/2014,Second Class,Consumer,West,Office Supplies,Binders,7,0.2,401.01,118.47
+CA-2017-000851,11/10/2014,15/10/2014,Same Day,Consumer,East,Furniture,Tables,6,0.1,431.37,327.43
+CA-2017-000852,12/10/2014,16/10/2014,Same Day,Home Office,South,Office Supplies,Storage,8,0.2,92.58,-107.27
+CA-2017-000853,12/10/2014,16/10/2014,Standard Class,Home Office,South,Furniture,Furnishings,4,0.1,650.91,182.84
+CA-2017-000854,12/10/2014,16/10/2014,Standard Class,Corporate,East,Furniture,Tables,10,0.2,1123.89,182.37
+CA-2017-000855,13/10/2014,17/10/2014,Same Day,Corporate,Central,Office Supplies,Binders,5,0.2,1717.29,-137.37
+CA-2017-000856,13/10/2014,17/10/2014,First Class,Home Office,South,Office Supplies,Binders,4,0.4,1337.19,92.59
+CA-2017-000857,13/10/2014,17/10/2014,Standard Class,Home Office,East,Furniture,Tables,12,0.2,876.44,397.3
+CA-2017-000858,14/10/2014,18/10/2014,Same Day,Consumer,East,Office Supplies,Storage,1,0.3,1906.71,399.31
+CA-2017-000859,14/10/2014,18/10/2014,Standard Class,Home Office,South,Furniture,Bookcases,12,0.2,1441.3,-130.53
+CA-2017-000860,14/10/2014,18/10/2014,First Class,Corporate,Central,Office Supplies,Binders,8,0.1,1861.03,-136.5
+CA-2017-000861,15/10/2014,19/10/2014,Second Class,Consumer,East,Technology,Phones,1,0.2,1059.9,-16.11
+CA-2017-000862,15/10/2014,19/10/2014,Standard Class,Corporate,West,Technology,Machines,5,0.0,525.22,412.34
+CA-2017-000863,15/10/2014,19/10/2014,First Class,Consumer,Central,Technology,Copiers,6,0.5,115.13,-109.77
+CA-2017-000864,16/10/2014,20/10/2014,Same Day,Home Office,Central,Technology,Accessories,6,0.1,1454.91,304.0
+CA-2017-000865,16/10/2014,20/10/2014,Standard Class,Corporate,South,Technology,Phones,13,0.0,251.39,-129.18
+CA-2017-000866,16/10/2014,20/10/2014,Standard Class,Consumer,South,Furniture,Chairs,5,0.1,612.52,236.2
+CA-2017-000867,17/10/2014,21/10/2014,Same Day,Consumer,West,Technology,Machines,3,0.3,1069.62,49.25
+CA-2017-000868,17/10/2014,21/10/2014,Second Class,Home Office,East,Technology,Accessories,5,0.5,1133.19,352.24
+CA-2017-000869,17/10/2014,21/10/2014,Same Day,Home Office,South,Technology,Machines,12,0.5,1205.16,-36.42
+CA-2017-000870,18/10/2014,22/10/2014,Standard Class,Home Office,South,Technology,Accessories,8,0.3,340.85,247.44
+CA-2017-000871,18/10/2014,22/10/2014,Same Day,Corporate,Central,Office Supplies,Paper,2,0.5,765.68,-35.02
+CA-2017-000872,18/10/2014,22/10/2014,First Class,Consumer,South,Furniture,Tables,6,0.3,1238.22,299.56
+CA-2017-000873,19/10/2014,23/10/2014,Same Day,Home Office,South,Technology,Phones,9,0.0,1939.94,411.57
+CA-2017-000874,19/10/2014,23/10/2014,Standard Class,Corporate,South,Technology,Copiers,8,0.4,1457.99,-111.24
+CA-2017-000875,19/10/2014,23/10/2014,Same Day,Corporate,South,Technology,Machines,11,0.1,1845.98,406.62
+CA-2017-000876,20/10/2014,24/10/2014,Second Class,Corporate,Central,Furniture,Furnishings,8,0.3,1526.8,215.5
+CA-2017-000877,20/10/2014,24/10/2014,Same Day,Home Office,West,Office Supplies,Storage,8,0.1,1187.52,-111.02
+CA-2017-000878,20/10/2014,24/10/2014,Second Class,Home Office,West,Furniture,Tables,13,0.0,392.13,99.28
+CA-2017-000879,21/10/2014,25/10/2014,First Class,Consumer,East,Office Supplies,Binders,7,0.4,1336.7,-87.4
+CA-2017-000880,21/10/2014,25/10/2014,Second Class,Consumer,South,Technology,Copiers,8,0.0,1250.53,290.24
+CA-2017-000881,21/10/2014,25/10/2014,Same Day,Home Office,Central,Technology,Phones,13,0.5,1208.91,331.21
+CA-2017-000882,22/10/2014,26/10/2014,Standard Class,Corporate,East,Furniture,Bookcases,6,0.1,984.67,-125.94
+CA-2017-000883,22/10/2014,26/10/2014,Second Class,Corporate,East,Furniture,Chairs,2,0.4,1062.03,154.3
+CA-2017-000884,22/10/2014,26/10/2014,First Class,Corporate,West,Office Supplies,Binders,2,0.5,675.54,370.24
+CA-2017-000885,23/10/2014,27/10/2014,Second Class,Consumer,Central,Office Supplies,Envelopes,8,0.4,1043.43,455.31
+CA-2017-000886,23/10/2014,27/10/2014,Second Class,Corporate,Central,Furniture,Tables,11,0.5,403.14,159.46
+CA-2017-000887,23/10/2014,27/10/2014,Second Class,Consumer,Central,Office Supplies,Binders,1,0.0,1612.3,465.2
+CA-2017-000888,24/10/2014,28/10/2014,First Class,Consumer,West,Furniture,Tables,6,0.3,379.7,174.98
+CA-2017-000889,24/10/2014,28/10/2014,Same Day,Corporate,West,Office Supplies,Storage,13,0.1,179.08,75.93
+CA-2017-000890,24/10/2014,28/10/2014,Second Class,Corporate,West,Furniture,Chairs,6,0.2,878.13,393.74
+CA-2017-000891,25/10/2014,29/10/2014,Second Class,Home Office,West,Furniture,Furnishings,11,0.2,1320.03,145.09
+CA-2017-000892,25/10/2014,29/10/2014,Standard Class,Home Office,West,Furniture,Bookcases,4,0.0,881.06,130.33
+CA-2017-000893,25/10/2014,29/10/2014,First Class,Corporate,South,Office Supplies,Storage,12,0.1,560.74,143.22
+CA-2017-000894,26/10/2014,30/10/2014,Second Class,Consumer,South,Office Supplies,Envelopes,11,0.1,1120.76,392.75
+CA-2017-000895,26/10/2014,30/10/2014,First Class,Consumer,Central,Office Supplies,Binders,13,0.0,700.53,382.36
+CA-2017-000896,26/10/2014,30/10/2014,Second Class,Consumer,East,Furniture,Chairs,11,0.1,1866.41,82.46
+CA-2017-000897,27/10/2014,31/10/2014,Same Day,Consumer,Central,Office Supplies,Storage,13,0.3,1846.06,33.31
+CA-2017-000898,27/10/2014,31/10/2014,Same Day,Consumer,East,Office Supplies,Binders,10,0.0,1009.72,144.35
+CA-2017-000899,27/10/2014,31/10/2014,Second Class,Home Office,West,Furniture,Tables,3,0.3,662.49,200.94
+CA-2017-000900,28/10/2014,01/11/2014,Same Day,Corporate,East,Technology,Copiers,13,0.1,1476.89,-33.16
+CA-2017-000901,28/10/2014,01/11/2014,Second Class,Home Office,Central,Furniture,Tables,11,0.0,83.06,355.77
+CA-2017-000902,28/10/2014,01/11/2014,Same Day,Consumer,Central,Office Supplies,Binders,3,0.1,954.79,140.54
+CA-2017-000903,29/10/2014,02/11/2014,Standard Class,Consumer,East,Furniture,Bookcases,13,0.0,679.28,33.83
+CA-2017-000904,29/10/2014,02/11/2014,Standard Class,Consumer,South,Technology,Copiers,13,0.1,1841.87,-125.23
+CA-2017-000905,29/10/2014,02/11/2014,Standard Class,Consumer,West,Furniture,Chairs,1,0.3,33.89,-32.81
+CA-2017-000906,30/10/2014,03/11/2014,First Class,Corporate,West,Office Supplies,Binders,3,0.3,1110.1,464.5
+CA-2017-000907,30/10/2014,03/11/2014,First Class,Consumer,Central,Technology,Machines,4,0.1,1483.92,13.57
+CA-2017-000908,30/10/2014,03/11/2014,Standard Class,Corporate,South,Office Supplies,Storage,11,0.0,975.19,-81.8
+CA-2017-000909,31/10/2014,04/11/2014,First Class,Consumer,East,Technology,Accessories,11,0.2,179.95,122.47
+CA-2017-000910,31/10/2014,04/11/2014,Same Day,Corporate,West,Technology,Copiers,5,0.3,1945.2,14.96
+CA-2017-000911,31/10/2014,04/11/2014,Second Class,Home Office,South,Furniture,Furnishings,3,0.3,1040.84,-175.39
+CA-2017-000912,01/11/2014,05/11/2014,Second Class,Consumer,West,Furniture,Bookcases,6,0.5,1232.23,26.2
+CA-2017-000913,01/11/2014,05/11/2014,Second Class,Corporate,South,Office Supplies,Paper,11,0.2,480.85,180.88
+CA-2017-000914,01/11/2014,05/11/2014,Standard Class,Home Office,South,Furniture,Furnishings,12,0.1,972.16,186.2
+CA-2017-000915,02/11/2014,06/11/2014,First Class,Consumer,Central,Furniture,Bookcases,5,0.0,864.01,49.59
+CA-2017-000916,02/11/2014,06/11/2014,Same Day,Consumer,West,Technology,Phones,3,0.5,159.04,113.11
+CA-2017-000917,02/11/2014,06/11/2014,Same Day,Consumer,East,Furniture,Furnishings,6,0.1,221.26,475.86
+CA-2017-000918,03/11/2014,07/11/2014,Standard Class,Corporate,Central,Technology,Accessories,6,0.4,1676.57,64.14
+CA-2017-000919,03/11/2014,07/11/2014,Same Day,Corporate,Central,Technology,Accessories,8,0.3,487.24,-19.24
+CA-2017-000920,03/11/2014,07/11/2014,Same Day,Home Office,East,Technology,Accessories,2,0.4,397.97,-29.57
+CA-2017-000921,04/11/2014,08/11/2014,Same Day,Corporate,Central,Office Supplies,Binders,1,0.3,1014.77,120.44
+CA-2017-000922,04/11/2014,08/11/2014,Same Day,Corporate,South,Office Supplies,Envelopes,4,0.3,1539.81,331.66
+CA-2017-000923,04/11/2014,08/11/2014,First Class,Consumer,South,Office Supplies,Envelopes,7,0.4,133.27,-55.81
+CA-2017-000924,05/11/2014,09/11/2014,Same Day,Consumer,West,Technology,Phones,11,0.4,1157.85,296.51
+CA-2017-000925,05/11/2014,09/11/2014,Second Class,Consumer,West,Office Supplies,Envelopes,10,0.1,247.23,-185.2
+CA-2017-000926,05/11/2014,09/11/2014,Standard Class,Consumer,East,Office Supplies,Binders,3,0.5,82.56,93.25
+CA-2017-000927,06/11/2014,10/11/2014,First Class,Consumer,West,Furniture,Chairs,3,0.5,114.96,343.11
+CA-2017-000928,06/11/2014,10/11/2014,Same Day,Consumer,South,Office Supplies,Binders,5,0.4,1669.99,37.11
+CA-2017-000929,06/11/2014,10/11/2014,First Class,Consumer,East,Office Supplies,Paper,5,0.1,244.77,194.62
+CA-2017-000930,07/11/2014,11/11/2014,Same Day,Home Office,East,Technology,Copiers,13,0.5,99.85,-56.51
+CA-2017-000931,07/11/2014,11/11/2014,Second Class,Home Office,West,Technology,Phones,10,0.1,881.42,319.4
+CA-2017-000932,07/11/2014,11/11/2014,Standard Class,Home Office,South,Technology,Copiers,3,0.1,1689.55,-163.4
+CA-2017-000933,08/11/2014,12/11/2014,Same Day,Home Office,East,Technology,Accessories,9,0.3,532.19,396.78
+CA-2017-000934,08/11/2014,12/11/2014,Same Day,Consumer,South,Technology,Phones,4,0.5,849.21,-61.26
+CA-2017-000935,08/11/2014,12/11/2014,Same Day,Home Office,South,Technology,Machines,13,0.5,89.45,412.08
+CA-2017-000936,09/11/2014,13/11/2014,Same Day,Consumer,South,Office Supplies,Paper,13,0.3,903.67,46.77
+CA-2017-000937,09/11/2014,13/11/2014,Standard Class,Home Office,West,Technology,Machines,3,0.4,1159.45,305.88
+CA-2017-000938,09/11/2014,13/11/2014,Standard Class,Corporate,Central,Technology,Copiers,11,0.3,1146.11,23.46
+CA-2017-000939,10/11/2014,14/11/2014,Second Class,Home Office,Central,Furniture,Furnishings,2,0.5,671.53,434.14
+CA-2017-000940,10/11/2014,14/11/2014,Standard Class,Home Office,East,Office Supplies,Paper,10,0.5,637.91,-111.35
+CA-2017-000941,10/11/2014,14/11/2014,Same Day,Consumer,South,Office Supplies,Envelopes,13,0.4,222.18,-75.04
+CA-2017-000942,11/11/2014,15/11/2014,Second Class,Home Office,West,Office Supplies,Storage,11,0.3,739.93,145.12
+CA-2017-000943,11/11/2014,15/11/2014,Second Class,Corporate,South,Technology,Phones,9,0.0,207.99,-142.64
+CA-2017-000944,11/11/2014,15/11/2014,Second Class,Consumer,South,Technology,Phones,4,0.0,1535.53,-62.81
+CA-2017-000945,12/11/2014,16/11/2014,Same Day,Consumer,West,Technology,Phones,3,0.4,1932.89,460.64
+CA-2017-000946,12/11/2014,16/11/2014,First Class,Home Office,Central,Furniture,Tables,7,0.3,1940.45,483.54
+CA-2017-000947,12/11/2014,16/11/2014,Same Day,Consumer,South,Technology,Copiers,8,0.3,1731.49,63.38
+CA-2017-000948,13/11/2014,17/11/2014,Standard Class,Consumer,South,Furniture,Bookcases,11,0.1,1205.58,446.3
+CA-2017-000949,13/11/2014,17/11/2014,Standard Class,Consumer,Central,Office Supplies,Envelopes,2,0.5,1404.72,181.38
+CA-2017-000950,13/11/2014,17/11/2014,Same Day,Consumer,West,Technology,Copiers,7,0.2,577.56,-11.18
+CA-2017-000951,14/11/2014,18/11/2014,Same Day,Consumer,East,Furniture,Furnishings,12,0.4,1265.23,291.68
+CA-2017-000952,14/11/2014,18/11/2014,Second Class,Consumer,Central,Furniture,Chairs,5,0.2,916.74,261.23
+CA-2017-000953,14/11/2014,18/11/2014,Same Day,Corporate,East,Technology,Machines,11,0.2,969.21,492.39
+CA-2017-000954,15/11/2014,19/11/2014,Second Class,Home Office,East,Office Supplies,Storage,5,0.4,1517.98,-14.47
+CA-2017-000955,15/11/2014,19/11/2014,Standard Class,Corporate,Central,Office Supplies,Envelopes,3,0.3,571.02,270.44
+CA-2017-000956,15/11/2014,19/11/2014,Second Class,Consumer,South,Office Supplies,Binders,5,0.4,642.9,-163.58
+CA-2017-000957,16/11/2014,20/11/2014,Same Day,Consumer,East,Furniture,Chairs,12,0.2,1850.04,-120.45
+CA-2017-000958,16/11/2014,20/11/2014,Standard Class,Home Office,East,Furniture,Bookcases,2,0.5,121.89,-197.26
+CA-2017-000959,16/11/2014,20/11/2014,First Class,Corporate,West,Furniture,Chairs,4,0.5,976.41,499.62
+CA-2017-000960,17/11/2014,21/11/2014,Second Class,Home Office,South,Furniture,Chairs,6,0.5,1826.47,361.59
+CA-2017-000961,17/11/2014,21/11/2014,Standard Class,Corporate,East,Office Supplies,Binders,1,0.3,1224.62,350.71
+CA-2017-000962,17/11/2014,21/11/2014,Second Class,Consumer,West,Technology,Accessories,10,0.0,1097.35,156.81
+CA-2017-000963,18/11/2014,22/11/2014,Standard Class,Home Office,South,Furniture,Furnishings,4,0.4,506.99,10.05
+CA-2017-000964,18/11/2014,22/11/2014,Standard Class,Home Office,Central,Furniture,Bookcases,6,0.5,693.12,-94.12
+CA-2017-000965,18/11/2014,22/11/2014,Second Class,Consumer,Central,Office Supplies,Storage,9,0.4,1705.58,-0.73
+CA-2017-000966,19/11/2014,23/11/2014,First Class,Home Office,West,Technology,Accessories,11,0.5,1122.84,63.18
+CA-2017-000967,19/11/2014,23/11/2014,Standard Class,Corporate,Central,Technology,Copiers,11,0.3,1034.34,329.42
+CA-2017-000968,19/11/2014,23/11/2014,Standard Class,Corporate,East,Office Supplies,Storage,13,0.0,208.16,177.76
+CA-2017-000969,20/11/2014,24/11/2014,Standard Class,Corporate,South,Office Supplies,Binders,2,0.0,41.9,-145.76
+CA-2017-000970,20/11/2014,24/11/2014,First Class,Corporate,East,Technology,Machines,11,0.5,1927.73,-187.38
+CA-2017-000971,20/11/2014,24/11/2014,First Class,Consumer,East,Furniture,Chairs,7,0.3,760.2,-128.37
+CA-2017-000972,21/11/2014,25/11/2014,Same Day,Home Office,Central,Technology,Accessories,6,0.1,1210.39,87.35
+CA-2017-000973,21/11/2014,25/11/2014,Second Class,Corporate,East,Office Supplies,Binders,2,0.4,168.63,453.24
+CA-2017-000974,21/11/2014,25/11/2014,First Class,Consumer,Central,Furniture,Bookcases,8,0.4,1369.4,246.18
+CA-2017-000975,22/11/2014,26/11/2014,Second Class,Home Office,South,Furniture,Bookcases,7,0.2,1865.81,361.28
+CA-2017-000976,22/11/2014,26/11/2014,Same Day,Home Office,South,Office Supplies,Storage,11,0.3,1155.57,126.46
+CA-2017-000977,22/11/2014,26/11/2014,Second Class,Consumer,East,Office Supplies,Paper,5,0.2,260.97,53.17
+CA-2017-000978,23/11/2014,27/11/2014,First Class,Consumer,West,Office Supplies,Paper,12,0.5,1167.63,-124.12
+CA-2017-000979,23/11/2014,27/11/2014,Second Class,Corporate,Central,Technology,Copiers,5,0.2,1535.03,413.15
+CA-2017-000980,23/11/2014,27/11/2014,First Class,Home Office,Central,Technology,Machines,7,0.0,818.77,348.21
+CA-2017-000981,24/11/2014,28/11/2014,Second Class,Home Office,East,Furniture,Chairs,9,0.4,1760.88,-82.32
+CA-2017-000982,24/11/2014,28/11/2014,First Class,Consumer,Central,Office Supplies,Paper,11,0.2,1300.88,158.58
+CA-2017-000983,24/11/2014,28/11/2014,First Class,Home Office,Central,Furniture,Bookcases,9,0.0,1799.51,141.16
+CA-2017-000984,25/11/2014,29/11/2014,Second Class,Corporate,West,Furniture,Bookcases,9,0.3,1250.78,237.56
+CA-2017-000985,25/11/2014,29/11/2014,Same Day,Home Office,West,Furniture,Tables,6,0.2,271.26,462.33
+CA-2017-000986,25/11/2014,29/11/2014,Standard Class,Consumer,East,Furniture,Furnishings,10,0.5,626.29,205.84
+CA-2017-000987,26/11/2014,30/11/2014,Same Day,Consumer,West,Office Supplies,Paper,6,0.5,411.57,178.15
+CA-2017-000988,26/11/2014,30/11/2014,Second Class,Corporate,East,Furniture,Tables,3,0.5,1818.56,-164.77
+CA-2017-000989,26/11/2014,30/11/2014,Same Day,Corporate,South,Office Supplies,Binders,1,0.4,1523.2,-155.96
+CA-2017-000990,27/11/2014,01/12/2014,First Class,Home Office,East,Office Supplies,Binders,7,0.2,1356.03,-68.86
+CA-2017-000991,27/11/2014,01/12/2014,Standard Class,Home Office,South,Technology,Copiers,4,0.3,608.92,-177.27
+CA-2017-000992,27/11/2014,01/12/2014,Second Class,Consumer,East,Office Supplies,Storage,1,0.2,376.25,320.35
+CA-2017-000993,28/11/2014,02/12/2014,Second Class,Corporate,Central,Technology,Accessories,8,0.4,1515.34,306.33
+CA-2017-000994,28/11/2014,02/12/2014,Second Class,Corporate,West,Office Supplies,Envelopes,12,0.0,953.57,-104.76
+CA-2017-000995,28/11/2014,02/12/2014,Standard Class,Corporate,South,Office Supplies,Binders,6,0.4,459.32,385.26
+CA-2017-000996,29/11/2014,03/12/2014,First Class,Home Office,East,Office Supplies,Paper,6,0.5,1237.08,-91.65
+CA-2017-000997,29/11/2014,03/12/2014,Second Class,Corporate,West,Technology,Machines,2,0.0,90.26,10.82
+CA-2017-000998,29/11/2014,03/12/2014,Same Day,Consumer,East,Technology,Phones,1,0.5,659.08,-25.72
+CA-2017-000999,30/11/2014,04/12/2014,Second Class,Consumer,West,Furniture,Chairs,13,0.1,942.43,60.61
